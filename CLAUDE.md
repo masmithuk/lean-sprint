@@ -6,6 +6,7 @@ Status: docs and scaffold. No skills or scripts built yet.
 
 ## Rules for any session here
 
+- Fewest words, no lost information. Applies to docs, skills, ADRs, output. Prefer tables and one-liners.
 - Ask before anything costly (big reads, many files, rewrites). Propose in one line.
 - Read only the doc your task needs (index below). Don't scan the repo.
 - Skills: follow docs/SKILL-CONVENTIONS.md. No subagents, hooks or loops.
