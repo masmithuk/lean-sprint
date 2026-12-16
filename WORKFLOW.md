@@ -35,5 +35,6 @@ tracker:        Jira | Linear | GitHub Issues | none…
 story format:   As a… | job story | other
 criteria style: Given/When/Then | checklist
 standards:      e.g. WCAG level, coding standards
+test framework: Playwright | Cypress | Selenium | none…
 model/effort:   default for routine work
 ```

@@ -90,6 +90,11 @@ Never "build feature X" or "fix until green". Repeat changes: do one by hand, th
 | Criteria → test cases | AI | `/qa-cases` low |
 | Field rules → test data | AI | `/qa-data` low |
 | Notes → bug report with repro | AI | `/qa-bug` low |
-| One scenario → one automation script (technical QA) | AI | `/qa-script` med |
+| What to automate, framework, page objects/fixtures | **Human** | |
+| Record a flow as a first script | **Codegen tool** (e.g. Playwright, 0 tokens) | |
+| Run suites in CI | **CI** (0 tokens) | |
+| One manual case → one automated test, using existing page objects | AI | `/qa-script` med |
+| UI changed: old selectors + new DOM snippet → updated selectors | AI | `/qa-selectors` low |
+| One flaky test + failure output → likely cause, fix | AI | `/qa-flaky` med |
 
-Never "write the full regression suite".
+Never "write the full regression suite" or "fix all flaky tests". One test per session.

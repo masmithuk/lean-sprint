@@ -4,3 +4,4 @@
 - Scaffold, docs, ADRs 0001–0008, MIT licence. No skills yet.
 - ADR 0009: per-skill model and effort.
 - Definition of done; generated docs/costs.md.
+- QA automation: `/qa-selectors`, `/qa-flaky`; codegen and CI as 0-token steps; TEAM.md `test framework`.
