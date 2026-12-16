@@ -1,82 +1,98 @@
 # Roles
 
-One table per role: when to use a skill, what goes in, what comes out, what it costs.
+Per role: who does each task (**Human** or **AI**), which command handles the AI part, and how to run it.
 
-Cost: **low** = short text in, short text out. **med** = needs a few files or a long input. Nothing here is **high**. If you need that, do the narrowing yourself first (see WORKFLOW.md).
+- Cost: **low** = short text in, short text out. **med** = a few files or long input. Nothing is high. If it would be, a human narrows it first (WORKFLOW.md).
+- Commands are namespaced in Claude Code (`/lean-sprint:ba-criteria`). Short names used here.
+- Every command reads `TEAM.md` if present, else asks once. Override per call: `/ba-criteria format=gherkin`.
+- Third-party skills are marked ↗ and listed in README.md.
 
-Every command reads `TEAM.md` if present (tracker, formats, standards, model). Otherwise it asks once. Override per call: `/ba-criteria format=gherkin`.
+## How to run a command
 
-Third-party skills are marked ↗ and listed in README.md.
+| You are | Where | Do this |
+|---|---|---|
+| **Technical** (dev, tech QA) | Claude Code, terminal or IDE | Type the command. Pass files by path: `/dev-task src/Foo.cs "implement X per IFoo"`. Start a fresh session per task |
+| **Non-technical** (PO, BA, PM, designer, manual QA) | Claude app (not Claude Code) | Paste the input, name the command: "Run ba-criteria on this story: …". Copy the output into your tracker. No repo or terminal needed |
+
+Same skills, same output. Only the way input goes in differs. If your team uses the Claude app, add the skills there as well; until then paste the skill's `SKILL.md` text as the prompt. *(Not yet tested. Confirm when the first skill is built.)*
 
 ## Everyone
 
-| When | Command | In → Out | Cost |
-|---|---|---|---|
-| First use on a project | `/setup` | 5 questions → `TEAM.md` | low |
-| Passing work to another role | `/handoff <from>-<to>` | work item → handoff note | low |
+| Task | Who | Command |
+|---|---|---|
+| Set team conventions (tracker, formats, standards, model) | Human decides, AI writes `TEAM.md` | `/setup` (low) |
+| Write the handoff note for the next role | AI drafts, sender checks | `/handoff <from>-<to>` (low) |
 
 ## Product Owner
 
-| When | Command | In → Out | Cost |
-|---|---|---|---|
-| Rough idea | `/po-story` | idea → epic + story drafts | low |
-| Feedback or meeting notes | `/po-digest` | notes → themes + actions | low |
-| Sprint ends | `/po-release-notes` | merged ticket list → release notes | low |
+| Task | Who | Command |
+|---|---|---|
+| Vision, priority, trade-offs, accepting work | **Human** | none |
+| Rough idea → epic and story drafts | AI | `/po-story` (low) |
+| Feedback or meeting notes → themes and actions | AI | `/po-digest` (low) |
+| Merged tickets → release notes | AI | `/po-release-notes` (low) |
 
-Keep human: priority and trade-offs.
+Technical: nothing extra. Non-technical: paste ideas or notes, copy results into the backlog.
 
 ## Business Analyst
 
-| When | Command | In → Out | Cost |
-|---|---|---|---|
-| Story drafted | `/ba-criteria` | story → Given/When/Then | low |
-| Before refinement | `/ba-gaps` | story + criteria → missing rules, edge cases | low |
-| Workshop done | `/ba-notes` | raw notes → structured requirements | low |
+| Task | Who | Command |
+|---|---|---|
+| Understand the business problem, talk to stakeholders, own the rules | **Human** | none |
+| Story → Given/When/Then criteria | AI | `/ba-criteria` (low) |
+| Find missing rules and edge cases | AI | `/ba-gaps` (low) |
+| Workshop notes → structured requirements | AI | `/ba-notes` (low) |
+| Sign off criteria | **Human** | none |
 
-Most valuable role for cost: sharp criteria stop dev and QA sessions guessing.
+The biggest cost saver: sharp criteria stop dev and QA sessions guessing. Run `/ba-gaps` before refinement.
 
 ## PM / Scrum Master
 
-| When | Command | In → Out | Cost |
-|---|---|---|---|
-| Weekly report | `/pm-status` | ticket export → status, risks, dependencies | low |
-| Retro | `/pm-retro` | notes → themes + actions | low |
-| Retro | `/pm-spend` | sprint token spend → expensive tasks, worth it? | low |
-| Meetings | `/pm-agenda` | topic list → agenda + follow-up | low |
-
-Also owns the AI budget: default model, effort, session rules.
+| Task | Who | Command |
+|---|---|---|
+| Delivery, risks, people, running ceremonies | **Human** | none |
+| Set the team AI budget and conventions | **Human** | none |
+| Ticket export → status, risks, dependencies | AI | `/pm-status` (low) |
+| Topics → agenda and follow-ups | AI | `/pm-agenda` (low) |
+| Retro notes → themes and actions | AI | `/pm-retro` (low) |
+| Sprint token spend → what was expensive, was it worth it | AI | `/pm-spend` (low) |
 
 ## Designer
 
-| When | Command | In → Out | Cost |
-|---|---|---|---|
-| Any UI text | `/design-copy` | screen + intent → microcopy, errors | low |
-| Design ready | `/design-a11y` | design description → accessibility checklist | low |
-| Design ready | `/design-handoff` | screens → named components, states, edge cases | low |
+| Task | Who | Command |
+|---|---|---|
+| UX flows, wireframes, visual design, design system | **Human** | none |
+| Microcopy and error messages | AI | `/design-copy` (low) |
+| Accessibility checklist against a design | AI | `/design-a11y` (low) |
+| Screens → named components, states, edge cases for devs | AI | `/design-handoff` (low) |
 
-Keep human: the design work. Full-page AI prototypes are many rounds, so avoid.
+Don't use AI for full-page prototypes: many rounds, medium to high cost.
 
 ## Developer
 
-| When | Command | In → Out | Cost |
-|---|---|---|---|
-| New codebase | `/dev-claude-md` | answers → project instruction file | low |
-| Skeleton written | `/dev-task` | one function + files given → code, then stop | med |
-| Bug narrowed | `/dev-ask` | code + exact error → cause + fix | low |
-| Code just written | `/dev-tests` | same-session code → unit tests | med |
-| Ready to merge | `/dev-pr` | diff → PR description + how to test | low |
+| Task | Who | Command |
+|---|---|---|
+| Choose approach and which files change; write signatures and skeleton | **Human** | none |
+| Reproduce and narrow a bug | **Human** | none |
+| Run builds and tests; paste back only failing lines | **Human** | none |
+| Main code review (design, business rules, access control) | **Human** | none |
+| Rename, extract, move | **IDE refactor tools** (no tokens) | none |
+| Project instruction file (CLAUDE.md) | AI drafts, dev checks | `/dev-claude-md` (low) |
+| Implement one named function, given the files | AI | `/dev-task` (med) |
+| Narrowed code + exact error → cause and fix | AI | `/dev-ask` (low) |
+| Unit tests for code just written, same session | AI | `/dev-tests` (med) |
+| Diff → PR description and how to test | AI | `/dev-pr` (low) |
 
-Avoid: "build feature X", "fix until green". You choose the files, run the build, paste back only failing lines.
+Never: "build feature X" or "fix until green". For repeat changes, do one by hand, then script it.
 
 ## Tester / QA
 
-| When | Command | In → Out | Cost |
-|---|---|---|---|
-| Criteria ready | `/qa-cases` | acceptance criteria → test cases | low |
-| Need data | `/qa-data` | field rules → test data set | low |
-| Bug found | `/qa-bug` | rough notes → repro, expected vs actual | low |
-| One scenario | `/qa-script` | one case → one automation script | med |
+| Task | Who | Command |
+|---|---|---|
+| Test strategy, exploratory testing, triage, what to automate | **Human** | none |
+| Acceptance criteria → test cases | AI | `/qa-cases` (low) |
+| Field rules → test data | AI | `/qa-data` (low) |
+| Rough notes → clear bug report with repro | AI | `/qa-bug` (low) |
+| One scenario → one automation script | AI | `/qa-script` (med) |
 
-Keep human: exploratory testing, triage, what to automate. Avoid: "write the full regression suite".
-
-> In Claude Code the commands are namespaced, e.g. `/lean-sprint:ba-criteria`.
+Technical QA: all four in Claude Code. Manual QA: the first three, in the Claude app. Never: "write the full regression suite".
