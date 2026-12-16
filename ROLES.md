@@ -3,6 +3,7 @@
 Who does each task (**Human** or AI), which command, how to run it.
 
 - Cost target: **low** = short text in/out; **med** = a few files or long input. None high: if it would be, a human narrows it first.
+- Each command picks its own model and effort in Claude Code (cheapest that works).
 - Commands read `TEAM.md`, else ask once. Override per call: `/ba-criteria format=gherkin`.
 
 ## Running a command
@@ -10,7 +11,7 @@ Who does each task (**Human** or AI), which command, how to run it.
 | You | Where | How |
 |---|---|---|
 | Technical (dev, tech QA) | Claude Code | Type it, pass files by path: `/dev-task src/Foo.cs "implement X per IFoo"`. Fresh session per task |
-| Non-technical (PO, BA, PM, designer, manual QA) | Claude app | Paste the skill's `SKILL.md` text from GitHub, then your input. Copy output to your tracker. Save as a Project to paste once |
+| Non-technical (PO, BA, PM, designer, manual QA) | Claude app | Pick the model named in the skill's `model:` line, paste its `SKILL.md` text from GitHub, then your input. Copy output to your tracker. Save as a Project to paste once |
 
 Why paste: skills are manual-only (ADR 0003), so the app may not run them by name. *Untested: confirm on first skill.*
 

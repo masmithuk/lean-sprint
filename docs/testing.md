@@ -8,7 +8,7 @@ Changes must keep working and stay non-breaking (ADR 0008).
 | Skill lint | Breaking skill changes | `tests/lint` | 0 | Every push |
 | Skill evals | Quality drop, cost creep | `tests/skills/<name>/cases/` | low, capped | When that skill changes |
 
-**Lint:** name unchanged (or bump + ADR); `disable-model-invocation: true`; one-line description; under 60 lines; no subagent, loop or hook instructions.
+**Lint:** name unchanged (or bump + ADR); `disable-model-invocation: true`; `model` and `effort` set; one-line description; under 60 lines; no subagent, loop or hook instructions.
 
 **Evals:** 2–3 cases written first, failing, then the skill. Pattern/structure assertions, no AI judge. Cheapest model, low effort, CI cost cap. Fail if median tokens exceed the ROLES.md target.
 

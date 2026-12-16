@@ -23,7 +23,7 @@ Cost rises left to right, so early stages must produce sharp inputs.
 4. Set a stop point: "one change, then stop".
 5. No open-ended loops without a human checkpoint.
 6. Run builds and tests yourself; paste back failing lines only.
-7. Cheap model, low effort by default; escalate for hard reasoning.
+7. Commands set their own model and effort. Outside commands: cheap model, low effort; escalate for hard reasoning.
 8. Spend freely on text, carefully on code exploration.
 9. No subagents by default. Repeat changes: IDE refactors or scripts.
 10. Review spend each retro (`/pm-spend`).
