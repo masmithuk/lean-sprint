@@ -1,25 +1,17 @@
 # Roadmap
 
-Status: **planned**, not built. Same rules as every skill (SKILL-CONVENTIONS.md).
-
-## Build order
+Planned, not built.
 
 1. `/setup`, `/handoff`
-2. `scripts/usage` (measuring.md), so every later skill is measured from day one
+2. `scripts/usage`, so every later skill is measured
 3. Role skills, one role at a time (ROLES.md)
-4. Ceremony extensions below
+4. Ceremony extensions:
 
-## Sprint ceremonies
+| Ceremony | AI part | Via |
+|---|---|---|
+| Refinement | Gaps, edge cases beforehand | `/ba-gaps` |
+| Retro | Themes across sprints from `RETROS.md` | `/pm-retro` |
+| Review/demo | Demo script, stakeholder summary | `/po-release-notes` |
+| Planning, standup, estimation | None: tracker reports, async template, human judgement | — |
 
-Ceremonies are human conversations. AI only preps before or writes up after, and only where it beats a free tool. Why: ADR 0006.
-
-| Ceremony | Purpose | AI part | Command |
-|---|---|---|---|
-| Refinement | Shared understanding before build | Gaps and edge cases beforehand | Reuse `/ba-gaps` |
-| Retro | Learn and change | Themes across sprints, from `RETROS.md` | Extend `/pm-retro` |
-| Review / demo | Stakeholder feedback | Demo script + summary from done tickets | Extend `/po-release-notes` |
-| Planning | Commit to a realistic goal | None: tracker reports do capacity and velocity | — |
-| Standup | Spot blockers | None: async template or tracker automation | — |
-| Estimation | Surface different understandings | None: AI numbers anchor the team | — |
-
-No new `/cer-*` commands.
+No `/cer-*` commands (ADR 0006).

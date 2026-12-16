@@ -1,10 +1,9 @@
-# 0007 Measure cost with a script over transcripts, not with AI or hooks
+# 0007 Measure with a script over transcripts
 
-Status: Accepted
-Date: 2026-12-16
+Status: Accepted · Date: 2026-12-16
 
-**Context:** We need cost per role and command, reportable at any time.
-**Decision:** A zero-token script reads saved session transcripts into `usage.csv` and reports. `/pm-spend` only summarises the report. App users log manually in `USAGE.md`.
-**Why:** A model can't see its exact token counts, and self-reporting costs tokens. Hooks would work but break ADR 0003. Rejected: per-skill self-report; logging hooks.
-**Consequences:** Needs one-task-per-session discipline for accurate attribution. App usage is approximate.
-**Revisit when:** Claude Code or the app offers per-command usage reporting natively.
+**Context:** Need cost per role and command, reportable any time.
+**Decision:** Zero-token script reads transcripts → `usage.csv` and reports. `/pm-spend` only summarises. App users log in `USAGE.md`.
+**Why:** Models can't see exact token counts; self-reporting costs tokens. Hooks would break ADR 0003. Rejected: self-report, logging hooks.
+**Consequences:** Accurate only with one task per session. App usage approximate.
+**Revisit when:** Claude offers per-command usage natively.

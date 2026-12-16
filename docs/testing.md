@@ -1,30 +1,17 @@
 # Testing
 
-Every script and skill change must keep working and stay non-breaking. Why: ADR 0008.
+Changes must keep working and stay non-breaking (ADR 0008).
 
 | Layer | Catches | Where | Tokens | Runs |
 |---|---|---|---|---|
-| Script tests | Wrong counts, transcript format changes | `tests/scripts/` with anonymised sample transcripts → expected `usage.csv` | 0 | Every push |
+| Script tests | Miscounts, transcript format changes | `tests/scripts/`: anonymised transcripts → expected `usage.csv` | 0 | Every push |
 | Skill lint | Breaking skill changes | `tests/lint` | 0 | Every push |
-| Skill evals | Output quality, cost creep | `tests/skills/<name>/cases/` | low, capped | Only when that skill changes |
+| Skill evals | Quality drop, cost creep | `tests/skills/<name>/cases/` | low, capped | When that skill changes |
 
-## Skill lint checks
+**Lint:** name unchanged (or bump + ADR); `disable-model-invocation: true`; one-line description; under 60 lines; no subagent, loop or hook instructions.
 
-- Name unchanged (or version bumped + ADR)
-- `disable-model-invocation: true`
-- One-line description; body under 60 lines
-- No subagent, loop or hook instructions
+**Evals:** 2–3 cases written first, failing, then the skill. Pattern/structure assertions, no AI judge. Cheapest model, low effort, CI cost cap. Fail if median tokens exceed the ROLES.md target.
 
-## Skill evals
+**Public interface:** command names, `TEAM.md` fields, `usage.csv` columns. Changing one needs an ADR, major bump in `plugin.json`, CHANGELOG entry. CI fails a rename without a bump.
 
-- Write 2-3 cases first (input + expected properties), see them fail, then write the skill.
-- Check with plain pattern/structure assertions, not an AI judge.
-- Cheapest model, low effort, cost cap in CI.
-- Record tokens per case; fail if the median rises above the skill's ROLES.md target.
-
-## Non-breaking
-
-- Public interface: command names, `TEAM.md` fields, `usage.csv` columns.
-- Changing one: ADR + major bump in `plugin/.claude-plugin/plugin.json` + CHANGELOG entry. CI fails a rename without a bump.
-
-CI workflow is added with the first real test, not before.
+CI workflow arrives with the first real test.
