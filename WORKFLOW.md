@@ -1,17 +1,27 @@
 # Workflow
 
 ```
-Discovery (PO, BA) → Design → Refinement (all) → Build (Dev) → Test (QA) → Release (PM, all)
+Discovery (PO) → Shape (BA + Designer together) → Refinement (all) → Build (Dev) → Test (QA) → Release (PM, all)
 ```
 
 Cost rises left to right, so early stages must produce sharp inputs.
+
+## Shape: BA and Designer together
+
+One story, worked in parallel until both agree, then one package to dev.
+
+| BA | Designer |
+|---|---|
+| Rules, criteria, edge cases | Flows, screens, states |
+| `/ba-gaps` on the designs: missing states, rules with no screen | `/design-a11y`, `/design-copy` on the criteria |
+
+Ready for dev = criteria and screens match: every rule has a state, every state has a criterion.
 
 ## Handoffs (`/handoff <from>-<to>`)
 
 | From → To | Contains |
 |---|---|
-| BA → Dev | Acceptance criteria, business rules |
-| Designer → Dev | Named components, states, edge cases |
+| BA + Designer → Dev (`/handoff shape-dev`) | Criteria, business rules, named components, states, edge cases: one package |
 | Dev → QA | What changed, how to test |
 | QA → Dev | Steps, input, expected vs actual |
 
