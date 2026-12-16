@@ -15,5 +15,6 @@
 | Escalate | user runs `/model` themselves | |
 
 8. Eval cases written first (testing.md).
+9. Meets docs/DONE.md before merge.
 
 Build order: docs/ROADMAP.md.

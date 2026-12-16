@@ -6,6 +6,8 @@
 | [decisions/](decisions/) | What we decided, why, when to revisit |
 | [measuring.md](measuring.md) | How cost is measured and reported |
 | [testing.md](testing.md) | How scripts and skills are tested |
+| [DONE.md](DONE.md) | Definition of done: documented and measured |
+| [costs.md](costs.md) | Measured cost per command (generated) |
 | [ROADMAP.md](ROADMAP.md) | What's next |
 | [SKILL-CONVENTIONS.md](SKILL-CONVENTIONS.md) | How to write a skill |
 
