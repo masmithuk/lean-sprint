@@ -1,0 +1,11 @@
+{
+  "name": "lean-sprint",
+  "owner": { "name": "masmithuk" },
+  "plugins": [
+    {
+      "name": "lean-sprint",
+      "source": "./plugin",
+      "description": "Role-based, token-cheap skills for agile teams: PO, BA, PM/SM, designer, dev, QA."
+    }
+  ]
+}

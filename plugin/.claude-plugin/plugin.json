@@ -1,0 +1,6 @@
+{
+  "name": "lean-sprint",
+  "description": "Role-based, token-cheap skills for agile teams: PO, BA, PM/SM, designer, dev, QA.",
+  "version": "0.0.1",
+  "author": { "name": "masmithuk" }
+}
