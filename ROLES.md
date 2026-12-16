@@ -5,16 +5,16 @@ Per role: who does each task (**Human** or **AI**), which command handles the AI
 - Cost: **low** = short text in, short text out. **med** = a few files or long input. Nothing is high. If it would be, a human narrows it first (WORKFLOW.md).
 - Commands are namespaced in Claude Code (`/lean-sprint:ba-criteria`). Short names used here.
 - Every command reads `TEAM.md` if present, else asks once. Override per call: `/ba-criteria format=gherkin`.
-- Third-party skills are marked ↗ and listed in README.md.
+- Third-party skills that cover more: see README.md.
 
 ## How to run a command
 
 | You are | Where | Do this |
 |---|---|---|
 | **Technical** (dev, tech QA) | Claude Code, terminal or IDE | Type the command. Pass files by path: `/dev-task src/Foo.cs "implement X per IFoo"`. Start a fresh session per task |
-| **Non-technical** (PO, BA, PM, designer, manual QA) | Claude app (not Claude Code) | Paste the input, name the command: "Run ba-criteria on this story: …". Copy the output into your tracker. No repo or terminal needed |
+| **Non-technical** (PO, BA, PM, designer, manual QA) | Claude app (not Claude Code) | Open the skill's `SKILL.md` on GitHub, copy its text, paste it as your first message, then paste your input. Copy the output into your tracker. Tip: save it as a Project or saved prompt so you paste once |
 
-Same skills, same output. Only the way input goes in differs. If your team uses the Claude app, add the skills there as well; until then paste the skill's `SKILL.md` text as the prompt. *(Not yet tested. Confirm when the first skill is built.)*
+Same instructions, same output. Why paste and not ask by name: skills are manual-only (ADR 0003), so the app may not run them on request. *(Test on the first skill; if uploaded skills can be run by name in the app, update this.)*
 
 ## Everyone
 
@@ -57,7 +57,7 @@ The biggest cost saver: sharp criteria stop dev and QA sessions guessing. Run `/
 | Retro notes → themes and actions | AI | `/pm-retro` (low) |
 | Sprint token spend → what was expensive, was it worth it | AI | `/pm-spend` (low) |
 
-Sprint ceremonies (refinement, planning, standup, review) are planned: see [docs/ROADMAP.md](docs/ROADMAP.md).
+Ceremonies: AI preps refinement, retro and demo only; planning, standup and estimation stay human. See [docs/ROADMAP.md](docs/ROADMAP.md).
 
 ## Designer
 

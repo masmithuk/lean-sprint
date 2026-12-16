@@ -2,7 +2,7 @@
 
 Most cost is **input tokens**: the context re-read on every turn. Output is dearer per token but far smaller. So a phase is expensive when it means many turns over a large context, not when it writes a lot.
 
-General patterns from how agentic coding tools spend tokens, not measured on our sessions. Measure ours with `/pm-spend` and the explain-usage skill.
+General patterns from how agentic coding tools spend tokens, not measured on our sessions. Measure ours with `scripts/usage` and `/pm-spend` (see [measuring.md](measuring.md)).
 
 | Cost | Phases |
 |---|---|
