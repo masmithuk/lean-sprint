@@ -11,4 +11,4 @@
 | [ROADMAP.md](ROADMAP.md) | What's next |
 | [SKILL-CONVENTIONS.md](SKILL-CONVENTIONS.md) | How to write a skill |
 
-Design choice made or changed? Copy `decisions/TEMPLATE.md`, next number, one page max. Never edit an accepted ADR's decision; supersede it.
+Design choice made or changed? Copy `decisions/TEMPLATE.md`, next number, keep it short. Never edit an accepted ADR's decision; supersede it.

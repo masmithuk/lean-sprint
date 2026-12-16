@@ -5,7 +5,7 @@ Anyone can see cost per role and command, any time. Designed, not built (ADR 000
 | Step | How | Tokens |
 |---|---|---|
 | Collect | `scripts/usage` reads Claude Code transcripts → `usage.csv` | 0 |
-| Report | `scripts/usage --report [--since DATE]` → by role, command, model; top 5 sessions | 0 |
+| Report | `scripts/usage --report [--since DATE]` → by role, command, model, most expensive sessions | 0 |
 | Publish | `scripts/usage --report > docs/costs.md` each sprint and skill change | 0 |
 | Write-up | `/pm-spend` summarises the report | low |
 

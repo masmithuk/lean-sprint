@@ -27,16 +27,15 @@ Ready for dev = criteria and screens match: every rule has a state, every state 
 
 ## Rules
 
-1. One task per session; start fresh.
-2. Can't state "done" in one sentence? Narrow it first.
-3. Paste context; never "look around the repo".
-4. Set a stop point: "one change, then stop".
-5. No open-ended loops without a human checkpoint.
-6. Run builds and tests yourself; paste back failing lines only.
-7. Commands set their own model and effort. Outside commands: cheap model, low effort; escalate for hard reasoning.
-8. Spend freely on text, carefully on code exploration.
-9. No subagents by default. Repeat changes: IDE refactors or scripts.
-10. Review spend each retro (`/pm-spend`).
+- One task per session; start fresh.
+- Can't state "done" in one sentence? Narrow it first.
+- Paste context; never "look around the repo".
+- Set a stop point ("one change, then stop"); no open-ended loops without a human checkpoint.
+- Run builds and tests yourself; paste back failing lines only.
+- Commands set their own model and effort. Outside commands: cheap model, low effort; escalate for hard reasoning.
+- Spend freely on text, carefully on code exploration.
+- No subagents by default. Repeat changes: IDE refactors or scripts.
+- Review spend each retro (`/pm-spend`).
 
 ## TEAM.md (written by `/setup`, all optional)
 
