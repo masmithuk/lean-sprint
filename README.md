@@ -14,6 +14,7 @@ Tool-agnostic: no Jira, GOV.UK or stack assumptions. Teams set their own in `TEA
 | [ROLES.md](ROLES.md) | Your role: when to use which command |
 | [WORKFLOW.md](WORKFLOW.md) | The flow, handoffs, team rules, `TEAM.md` |
 | [docs/SKILL-CONVENTIONS.md](docs/SKILL-CONVENTIONS.md) | Rules for writing and testing a skill |
+| [docs/](docs/README.md) | Why and what we decided (cost guide, ADRs) |
 
 ## Install (once skills exist)
 
