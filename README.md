@@ -13,7 +13,7 @@ Status: docs and scaffold. No skills yet. Working on the repo with Claude? `CLAU
 ## Install (once skills exist)
 
 ```
-/plugin marketplace add masmithuk/lean-sprint-
+/plugin marketplace add masmithuk/lean-sprint
 /plugin install lean-sprint@lean-sprint
 /lean-sprint:setup        once per project
 ```
