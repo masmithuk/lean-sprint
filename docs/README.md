@@ -4,6 +4,7 @@
 |---|---|
 | [cost-guide.md](cost-guide.md) | Why cost drives every design choice |
 | [decisions/](decisions/) | What we decided, why, and when to revisit |
+| [ROADMAP.md](ROADMAP.md) | What's planned, incl. sprint ceremonies |
 | [SKILL-CONVENTIONS.md](SKILL-CONVENTIONS.md) | How to write and test a skill |
 
 ## Keeping it current

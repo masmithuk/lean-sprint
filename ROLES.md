@@ -57,6 +57,8 @@ The biggest cost saver: sharp criteria stop dev and QA sessions guessing. Run `/
 | Retro notes → themes and actions | AI | `/pm-retro` (low) |
 | Sprint token spend → what was expensive, was it worth it | AI | `/pm-spend` (low) |
 
+Sprint ceremonies (refinement, planning, standup, review) are planned: see [docs/ROADMAP.md](docs/ROADMAP.md).
+
 ## Designer
 
 | Task | Who | Command |
