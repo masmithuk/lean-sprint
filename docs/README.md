@@ -6,6 +6,7 @@
 | [decisions/](decisions/) | What we decided, why, and when to revisit |
 | [measuring.md](measuring.md) | How we measure and report token cost |
 | [ROADMAP.md](ROADMAP.md) | What's planned, incl. sprint ceremonies |
+| [testing.md](testing.md) | How scripts and skills are tested |
 | [SKILL-CONVENTIONS.md](SKILL-CONVENTIONS.md) | How to write and test a skill |
 
 ## Keeping it current

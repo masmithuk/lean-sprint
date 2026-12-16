@@ -5,6 +5,8 @@ Humans do the context-heavy work. AI gets short, bounded tasks with a clear fini
 
 Tool-agnostic: no Jira, GOV.UK or stack assumptions. Teams set their own in `TEAM.md`.
 
+Working on this repo with Claude? `CLAUDE.md` is the index every session loads.
+
 **Status:** docs and scaffold only. No skills built yet.
 
 ## Start here
