@@ -9,3 +9,4 @@
 - Removed arbitrary limits and rule numbering.
 - Cost guard rule for all sessions (ADR 0010).
 - Cost guard suggests cheaper models (ADR 0011).
+- Cost guard stops and asks when a cheaper model would do (ADR 0012, supersedes 0011).
