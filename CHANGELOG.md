@@ -8,3 +8,4 @@
 - Workflow: BA and Designer shape stories together; single `shape-dev` handoff.
 - Removed arbitrary limits and rule numbering.
 - Cost guard rule for all sessions (ADR 0010).
+- Cost guard suggests cheaper models (ADR 0011).

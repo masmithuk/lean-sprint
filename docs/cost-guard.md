@@ -1,6 +1,6 @@
 # Cost guard
 
-Make Claude warn before expensive work and suggest a cheaper split, in every session. Why: ADR 0010.
+Make Claude warn before expensive work and suggest a cheaper split, in every session. Why: ADRs 0010, 0011.
 
 ## Rule (paste as-is)
 
@@ -10,6 +10,9 @@ exploring a codebase, large refactors, multi-agent or subagent work, long sessio
 warn me in one line, then suggest a cheaper split. For debugging: say it's expensive, and ask me
 to reproduce and narrow it to the failing method or function, then paste that code with the exact
 error for a one-shot answer. Only go ahead once I confirm.
+If the current model or effort is more than a task needs, say so in one line before starting and
+name a cheaper one (e.g. Haiku for text work, Sonnet for routine code, Opus only for hard
+reasoning). Carry on unless I switch.
 ```
 
 ## Where it goes
