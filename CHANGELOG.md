@@ -7,3 +7,4 @@
 - QA automation: `/qa-selectors`, `/qa-flaky`; codegen and CI as 0-token steps; TEAM.md `test framework`.
 - Workflow: BA and Designer shape stories together; single `shape-dev` handoff.
 - Removed arbitrary limits and rule numbering.
+- Cost guard rule for all sessions (ADR 0010).

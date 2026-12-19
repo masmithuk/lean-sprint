@@ -26,6 +26,7 @@ Status: docs and scaffold. No skills or scripts built yet.
 | Why a choice was made | docs/decisions/ (titles say it) |
 | What to build next | docs/ROADMAP.md |
 | Cost background | docs/cost-guide.md |
+| Warn-before-expensive rule | docs/cost-guard.md |
 | Linked third-party skills | README.md |
 | Model per command | docs/SKILL-CONVENTIONS.md |
 | Is it finished? | docs/DONE.md |
