@@ -1,0 +1,17 @@
+# Case 1: solo Unity game
+
+## Input
+
+TEAM.md: `criteria style:` Given/When/Then, `story format:` user story
+
+Story: As a player, I want to pick up a health potion so that I can restore health.
+Rules: potion heals 25 HP; health never exceeds max 100; potion is consumed on pickup; no pickup when already at 100 HP (potion stays).
+
+## Expected output
+
+- Given/When/Then, matching TEAM.md `criteria style`
+- One criterion per rule: 4 criteria (heal 25, cap 100, consumed, no pickup at full)
+- Each criterion has one Given, one When, one Then
+- Values stated exactly (25, 100)
+- No rule invented beyond the input (no sound, VFX, inventory)
+- No preamble, recap or questions. Criteria only, then stop.
