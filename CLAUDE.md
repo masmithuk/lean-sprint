@@ -43,4 +43,5 @@ Status: skills being built; see CHANGELOG.md.
 | Linked third-party skills | README.md |
 | Model per command | docs/SKILL-CONVENTIONS.md |
 | Is it finished? | docs/DONE.md |
+| Releasing a version | docs/releasing.md |
 | What each command costs | docs/costs.md |

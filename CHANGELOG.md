@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+
+## 0.1.0 (2026-12-19)
 - Skill lint: `tests/lint/run.sh` (#3, PR #37).
 - `/setup` (#9, PR #38).
 - `/handoff` (#10, PR #39).
