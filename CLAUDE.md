@@ -23,6 +23,8 @@ Status: docs and scaffold. No skills or scripts built yet.
 - Comment on the issue with the PR link.
 - Eval cases cover both profiles: solo Unity game, multi-person web app.
 - Skip the eval runner (#4) and CI (#5) until built; say so in the PR.
+- Until #2 and #4 exist, the DONE.md "measured" item is pending: write "Measurement pending #2, #4" in the PR. Don't block on it.
+- Read docs/testing.md for any skill or script task.
 - End with: "Done", PR link, issue numbers, tokens used.
 
 ## Index: read this when…
