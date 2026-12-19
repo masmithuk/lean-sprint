@@ -16,6 +16,7 @@
 - `/ba-gaps`: missing states and unscreened rules from story, rules and designs (#17).
 - `/dev-task`: one named function + files in, code out; refuses broad asks (#27).
 - `/dev-ask`: narrowed code + exact error in, cause and fix out; refuses broad asks (#28).
+- `/dev-tests`: code just written in, unit tests in TEAM.md framework out; refuses broad asks (#29).
 
 ## 0.0.1 (2026-12-16)
 - Scaffold, docs, ADRs 0001–0008, MIT licence. No skills yet.
