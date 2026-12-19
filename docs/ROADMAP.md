@@ -2,10 +2,11 @@
 
 Planned, not built.
 
-1. `/setup`, `/handoff`
-2. `scripts/usage`, so every later skill is measured
-3. Role skills, one role at a time (ROLES.md)
-4. Ceremony extensions:
+Tracked as [issues](https://github.com/masmithuk/lean-sprint/issues), one milestone per step.
+
+1. Tooling and checks: lint, eval runner and `scripts/usage` first, since skills are test-first and measured
+2. Foundation skills: `/setup`, `/handoff`
+3. Role skills, one role at a time (ROLES.md), incl. ceremony extensions:
 
 | Ceremony | AI part | Via |
 |---|---|---|
