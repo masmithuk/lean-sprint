@@ -15,6 +15,16 @@ Status: docs and scaffold. No skills or scripts built yet.
 - Design change? Add an ADR in docs/decisions/. Never edit an accepted one.
 - Command names and TEAM.md fields are public: renames need an ADR + major version.
 
+## Finishing a task (every session)
+
+- Branch from main. One PR per issue. PR body has `Closes #N`.
+- Push, then confirm: `git ls-remote --heads origin <branch>`. If push fails: `git -c push.negotiate=true push -u origin <branch>`, retry once, else report the error. Never say done until the branch is on GitHub.
+- GitHub GraphQL is blocked: use `gh api` REST. Open PR: `gh api repos/masmithuk/lean-sprint/pulls -f title=… -f head=<branch> -f base=main -f body=…`. Ready for review, not draft. Don't merge.
+- Comment on the issue with the PR link.
+- Eval cases cover both profiles: solo Unity game, multi-person web app.
+- Skip the eval runner (#4) and CI (#5) until built; say so in the PR.
+- End with: "Done", PR link, issue numbers, tokens used.
+
 ## Index: read this when…
 
 | Task | Read |
