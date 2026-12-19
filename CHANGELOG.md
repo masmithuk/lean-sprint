@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- From Software-Factory: untrusted-input and personal-data rules in skill conventions; understanding check before high-risk merges.
 
 ## 0.1.0 (2026-12-19)
 - Skill lint: `tests/lint/run.sh` (#3, PR #37).

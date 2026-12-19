@@ -72,7 +72,7 @@ Avoid AI full-page prototypes: many rounds, med–high cost.
 | Approach, files, signatures, skeleton | **Human** | |
 | Reproduce and narrow bugs | **Human** | |
 | Builds, tests; paste back failing lines only | **Human** | |
-| Main code review (design, rules, access) | **Human** | |
+| Main code review (design, rules, access); owner restates what a high-risk change does before merge | **Human** | |
 | Rename, extract, move | **IDE tools** (0 tokens) | |
 | CLAUDE.md for a project | AI drafts, dev checks | `/dev-claude-md` low |
 | One named function, files given | AI | `/dev-task` med |
