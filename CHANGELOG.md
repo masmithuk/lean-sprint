@@ -1,6 +1,15 @@
 # Changelog
 
 ## Unreleased
+- Skill lint: `tests/lint/run.sh` (#3, PR #37).
+- `/setup` (#9, PR #38).
+- `/handoff` (#10, PR #39).
+- `/ba-criteria` (#16, PR #40).
+- `/ba-gaps` (#17, PR #41).
+- `/dev-task` (#27, PR #42).
+- Session finishing rules in CLAUDE.md.
+
+## Unreleased
 - `/ba-gaps`: missing states and unscreened rules from story, rules and designs (#17).
 - `/dev-task`: one named function + files in, code out; refuses broad asks (#27).
 

@@ -2,7 +2,7 @@
 
 Claude Code plugin: short, manual, role-based skills that keep token spend low. Humans do context-heavy work; AI does bounded tasks.
 
-Status: docs and scaffold. No skills or scripts built yet.
+Status: skills being built; see CHANGELOG.md.
 
 ## Rules for any session here
 
@@ -25,6 +25,7 @@ Status: docs and scaffold. No skills or scripts built yet.
 - Skip the eval runner (#4) and CI (#5) until built; say so in the PR.
 - Until #2 and #4 exist, the DONE.md "measured" item is pending: write "Measurement pending #2, #4" in the PR. Don't block on it.
 - Read docs/testing.md for any skill or script task.
+- Add one line under `## Unreleased` in CHANGELOG.md. Don't change the version.
 - End with: "Done", PR link, issue numbers, tokens used.
 
 ## Index: read this when…
