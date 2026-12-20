@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- `/brief`: one-question interview in, `PROJECT.md` out; both profiles (#51).
 - README: what it does, available commands, install, first-feature walkthrough. ROLES.md marks available commands.
 
 ## 0.2.0 (2026-12-20)

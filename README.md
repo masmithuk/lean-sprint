@@ -19,6 +19,7 @@ Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, 
 | Role | Command | In → out |
 |---|---|---|
 | Everyone | `/setup` | Your answers → `TEAM.md` (tracker, formats, test framework). Run once per project |
+| Everyone | `/brief` | Your answers (one question at a time) → `PROJECT.md`: goal, users, features, rules, constraints, out of scope |
 | Everyone | `/handoff` | Work item → handoff note (`shape-dev`, `dev-qa`, `qa-dev`) |
 | BA | `/ba-criteria` | Story → acceptance criteria |
 | BA | `/ba-gaps` | Story, criteria, designs → missing rules and edge cases |
@@ -75,6 +76,7 @@ Install single skills, not packs: packs load every description into every sessio
 |---|---|---|
 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | PO/PM specs, roadmaps; design (accessibility, UX writing, handoff); engineering (debug, ADRs, deploy checklist) | Whole-plugin installs |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | `to-tickets`, `pr`, `grill-me`, `domain-modeling`, `tdd`, `setup-pre-commit`, `git-guardrails-claude-code` | `code-review`, `wayfinder`, `implement`, `claude-handoff` (agents, long runs) |
+| [mattpocock/skills](https://github.com/mattpocock/skills) `grill-with-docs` | Heavier alternative to `/brief`: same interview, adds ADRs and a glossary | Using it alongside `/brief` for the same project |
 | [poteto/noodle](https://github.com/poteto/noodle) | `adversarial-review`, `unslop`, `ts-best-practices`, `debugging` | `adversarial-review` until cost checked |
 | [CrashBytes/claude-role-skills](https://github.com/CrashBytes/claude-role-skills) | Reference for PO, Scrum Master commands | Auto-activating skills |
 
