@@ -2,25 +2,72 @@
 
 Role-based Claude skills for agile teams, built for low token spend. Humans do context-heavy work; AI does bounded tasks. Tool-agnostic: teams set tracker, formats and standards in `TEAM.md`.
 
-Status: docs and scaffold. No skills yet. Working on the repo with Claude? `CLAUDE.md` is the index.
+Version 0.2.0. Working on this repo with Claude? `CLAUDE.md` is the index.
 
-| Read | For |
-|---|---|
-| [ROLES.md](ROLES.md) | Your role: human vs AI tasks, commands |
-| [WORKFLOW.md](WORKFLOW.md) | Flow, handoffs, rules, `TEAM.md` |
-| [docs/](docs/README.md) | Decisions, cost, measuring, testing, roadmap |
+## What it does
 
-## Install (once skills exist)
+Most AI cost comes from long sessions re-reading big contexts: agent loops, "fix until green", exploring code. lean-sprint avoids that by splitting the work:
+
+- **Humans** decide, explore, narrow bugs, run builds and review.
+- **AI** does short tasks with a clear finish: a story in, criteria out; one function in, code out.
+- Each command picks its own cheap model, does one job and stops. Nothing runs unless you type it.
+
+Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, BA, designer, devs, QA).
+
+## Available commands
+
+| Role | Command | In → out |
+|---|---|---|
+| Everyone | `/setup` | Your answers → `TEAM.md` (tracker, formats, test framework). Run once per project |
+| Everyone | `/handoff` | Work item → handoff note (`shape-dev`, `dev-qa`, `qa-dev`) |
+| BA | `/ba-criteria` | Story → acceptance criteria |
+| BA | `/ba-gaps` | Story, criteria, designs → missing rules and edge cases |
+| Dev | `/dev-task` | One named function + its files → code |
+| Dev | `/dev-ask` | Narrowed code + exact error → cause and fix |
+| Dev | `/dev-tests` | Code just written → unit tests |
+| QA | `/qa-cases` | Acceptance criteria → test cases |
+| QA | `/qa-bug` | Rough notes → bug report with repro steps |
+
+Planned: see [ROLES.md](ROLES.md) and [issues](https://github.com/masmithuk/lean-sprint/issues).
+
+## Install
+
+In Claude Code, from your project folder:
 
 ```
 /plugin marketplace add masmithuk/lean-sprint
 /plugin install lean-sprint@lean-sprint
-/lean-sprint:setup        once per project
+/lean-sprint:setup
 ```
 
-Commands are namespaced (`/lean-sprint:ba-criteria`); docs use short names.
+Commands are namespaced (`/lean-sprint:ba-criteria`); docs use short names. Update with `/plugin marketplace update`.
 
-## Existing skills: link, don't rebuild
+Claude app (non-technical roles): open a skill's `plugin/skills/<name>/SKILL.md`, paste its text as your first message, then your input. See [ROLES.md](ROLES.md).
+
+## Your first feature
+
+One small feature, one fresh session per step:
+
+1. **Shape:** write one story. `/ba-criteria`, then `/ba-gaps`, then `/handoff shape-dev`.
+2. **Skeleton (you):** create the file and empty method. You choose where it goes.
+3. **Build:** `/dev-task <file> "implement <method> per the criteria"`.
+4. **Run it (you):** play or run it. Error? Narrow it to the line, then `/dev-ask`.
+5. **Test:** `/dev-tests`, then run the tests yourself.
+6. **QA:** `/qa-cases`; anything broken → `/qa-bug`.
+
+## Keep costs down everywhere
+
+Add the [cost guard](docs/cost-guard.md) rule to your Claude settings and `~/.claude/CLAUDE.md`. Claude then warns before expensive tasks and asks before using a pricier model than needed.
+
+## Learn more
+
+| Read | For |
+|---|---|
+| [ROLES.md](ROLES.md) | Each role: human vs AI tasks, all commands |
+| [WORKFLOW.md](WORKFLOW.md) | Flow, handoffs, team rules, `TEAM.md` |
+| [docs/](docs/README.md) | Why we decided things, cost, testing, roadmap |
+
+## Other skills that pair well
 
 Install single skills, not packs: packs load every description into every session and some start subagents. Links unverified; check each first.
 

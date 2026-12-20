@@ -1,6 +1,6 @@
 # Roles
 
-Who does each task (**Human** or AI), which command, how to run it.
+Who does each task (**Human** or AI), which command, how to run it. Commands marked ✓ are available; the rest are planned.
 
 - Cost target: **low** = short text in/out; **med** = a few files or long input. None high: if it would be, a human narrows it first.
 - Each command picks its own model and effort in Claude Code (cheapest that works).
@@ -19,8 +19,8 @@ Why paste: skills are manual-only (ADR 0003), so the app may not run them by nam
 
 | Task | Who | Command |
 |---|---|---|
-| Set conventions (tracker, formats, standards, model) | Human decides, AI writes `TEAM.md` | `/setup` low |
-| Handoff note to next role | AI drafts, sender checks | `/handoff <from>-<to>` low |
+| Set conventions (tracker, formats, standards, model) | Human decides, AI writes `TEAM.md` | `/setup` ✓ low |
+| Handoff note to next role | AI drafts, sender checks | `/handoff <from>-<to>` ✓ low |
 
 ## Product Owner
 
@@ -36,8 +36,8 @@ Why paste: skills are manual-only (ADR 0003), so the app may not run them by nam
 | Task | Who | Command |
 |---|---|---|
 | Business problem, stakeholders, rules, sign-off | **Human** | |
-| Story → Given/When/Then | AI | `/ba-criteria` low |
-| Missing rules, edge cases (run before refinement) | AI | `/ba-gaps` low |
+| Story → Given/When/Then | AI | `/ba-criteria` ✓ low |
+| Missing rules, edge cases (run before refinement) | AI | `/ba-gaps` ✓ low |
 | Workshop notes → requirements | AI | `/ba-notes` low |
 
 Biggest cost saver: sharp criteria stop dev and QA sessions guessing.
@@ -75,9 +75,9 @@ Avoid AI full-page prototypes: many rounds, med–high cost.
 | Main code review (design, rules, access); owner restates what a high-risk change does before merge | **Human** | |
 | Rename, extract, move | **IDE tools** (0 tokens) | |
 | CLAUDE.md for a project | AI drafts, dev checks | `/dev-claude-md` low |
-| One named function, files given | AI | `/dev-task` med |
-| Narrowed code + exact error → cause, fix | AI | `/dev-ask` low |
-| Unit tests for code just written | AI | `/dev-tests` med |
+| One named function, files given | AI | `/dev-task` ✓ med |
+| Narrowed code + exact error → cause, fix | AI | `/dev-ask` ✓ low |
+| Unit tests for code just written | AI | `/dev-tests` ✓ med |
 | Diff → PR description, how to test | AI | `/dev-pr` low |
 
 Never "build feature X" or "fix until green". Repeat changes: do one by hand, then script it.
@@ -87,9 +87,9 @@ Never "build feature X" or "fix until green". Repeat changes: do one by hand, th
 | Task | Who | Command |
 |---|---|---|
 | Strategy, exploratory, triage, what to automate | **Human** | |
-| Criteria → test cases | AI | `/qa-cases` low |
+| Criteria → test cases | AI | `/qa-cases` ✓ low |
 | Field rules → test data | AI | `/qa-data` low |
-| Notes → bug report with repro | AI | `/qa-bug` low |
+| Notes → bug report with repro | AI | `/qa-bug` ✓ low |
 | What to automate, framework, page objects/fixtures | **Human** | |
 | Record a flow as a first script | **Codegen tool** (e.g. Playwright, 0 tokens) | |
 | Run suites in CI | **CI** (0 tokens) | |

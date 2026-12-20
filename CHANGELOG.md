@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- README: what it does, available commands, install, first-feature walkthrough. ROLES.md marks available commands.
 
 ## 0.2.0 (2026-12-20)
 - `/dev-ask` (#28, PR #43).
