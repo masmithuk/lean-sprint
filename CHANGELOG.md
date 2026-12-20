@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+
+## 0.3.1 (2026-12-20)
 - `/brief`: interview continues after each answer until PROJECT.md is complete or the user accepts all suggestions (#55).
 - Marketplace entry carries the version, so apps see updates.
 
