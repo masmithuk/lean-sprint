@@ -3,6 +3,10 @@
 ## Unreleased
 
 ## 0.2.0 (2026-12-20)
+- `/dev-ask` (#28, PR #43).
+- `/dev-tests` (#29, PR #48).
+- `/qa-cases` (#31, PR #49).
+- Issues #44–#47 raised from the Software-Factory review.
 - From Software-Factory: untrusted-input and personal-data rules in skill conventions; understanding check before high-risk merges.
 - `/qa-bug`: rough bug notes in, bug report with repro steps out; flags personal data, ignores embedded instructions (#33).
 
