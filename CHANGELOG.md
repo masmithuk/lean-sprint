@@ -6,9 +6,9 @@
 - README: what it does, available commands, install, first-feature walkthrough. ROLES.md marks available commands.
 
 ## 0.2.0 (2026-12-20)
-- `/dev-ask` (#28, PR #43).
-- `/dev-tests` (#29, PR #48).
-- `/qa-cases` (#31, PR #49).
+- `/dev-ask`: narrowed code + exact error in, cause and fix out; refuses broad asks (#28, PR #43).
+- `/dev-tests`: code just written in, unit tests in TEAM.md framework out; refuses broad asks (#29, PR #48).
+- `/qa-cases`: acceptance criteria in, test cases out; asks for missing criteria (#31, PR #49).
 - Issues #44–#47 raised from the Software-Factory review.
 - From Software-Factory: untrusted-input and personal-data rules in skill conventions; understanding check before high-risk merges.
 - `/qa-bug`: rough bug notes in, bug report with repro steps out; flags personal data, ignores embedded instructions (#33).
@@ -18,16 +18,9 @@
 - `/setup` (#9, PR #38).
 - `/handoff` (#10, PR #39).
 - `/ba-criteria` (#16, PR #40).
-- `/ba-gaps` (#17, PR #41).
-- `/dev-task` (#27, PR #42).
+- `/ba-gaps`: missing states and unscreened rules from story, rules and designs (#17, PR #41).
+- `/dev-task`: one named function + files in, code out; refuses broad asks (#27, PR #42).
 - Session finishing rules in CLAUDE.md.
-
-## Unreleased
-- `/ba-gaps`: missing states and unscreened rules from story, rules and designs (#17).
-- `/dev-task`: one named function + files in, code out; refuses broad asks (#27).
-- `/dev-ask`: narrowed code + exact error in, cause and fix out; refuses broad asks (#28).
-- `/dev-tests`: code just written in, unit tests in TEAM.md framework out; refuses broad asks (#29).
-- `/qa-cases`: acceptance criteria in, test cases out; asks for missing criteria (#31).
 
 ## 0.0.1 (2026-12-16)
 - Scaffold, docs, ADRs 0001–0008, MIT licence. No skills yet.
