@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+
+## 0.2.0 (2026-12-20)
 - From Software-Factory: untrusted-input and personal-data rules in skill conventions; understanding check before high-risk merges.
 - `/qa-bug`: rough bug notes in, bug report with repro steps out; flags personal data, ignores embedded instructions (#33).
 
