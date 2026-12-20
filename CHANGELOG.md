@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+
+## 0.3.0 (2026-12-20)
 - `/brief`: one-question interview in, `PROJECT.md` out; both profiles (#51).
 - `/ba-criteria` and `/ba-gaps`: read `PROJECT.md` rules; accept story IDs and lists of stories (#52).
 - README: what it does, available commands, install, first-feature walkthrough. ROLES.md marks available commands.
