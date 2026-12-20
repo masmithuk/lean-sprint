@@ -11,5 +11,5 @@ Steps, on the owner's go-ahead:
 
 | Who | Does |
 |---|---|
-| Orchestrator session | Bump `plugin/.claude-plugin/plugin.json`; move Unreleased under the new version; push to main |
+| Orchestrator session | Bump the version in `plugin/.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json` (keep them equal); move Unreleased under the new version; push to main |
 | Owner (sessions can't) | GitHub → Releases → new tag `vX.Y.Z` on main; paste the changelog section; publish | Users update with `/plugin marketplace update`.

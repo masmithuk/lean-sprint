@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Marketplace entry carries the version, so apps see updates.
 
 ## 0.3.0 (2026-12-20)
 - `/brief`: one-question interview in, `PROJECT.md` out; both profiles (#51).
