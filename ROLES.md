@@ -20,6 +20,7 @@ Why paste: skills are manual-only (ADR 0003), so the app may not run them by nam
 | Task | Who | Command |
 |---|---|---|
 | Set conventions (tracker, formats, standards, model) | Human decides, AI writes `TEAM.md` | `/setup` ✓ low |
+| Project brief: goal, users, rules, constraints | Human answers, AI writes `PROJECT.md` | `/brief` ✓ low |
 | Handoff note to next role | AI drafts, sender checks | `/handoff <from>-<to>` ✓ low |
 
 ## Product Owner

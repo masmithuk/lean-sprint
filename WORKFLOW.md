@@ -6,6 +6,10 @@ Discovery (PO) → Shape (BA + Designer together) → Refinement (all) → Build
 
 Cost rises left to right, so early stages must produce sharp inputs.
 
+## Discovery: PO
+
+`/brief` interviews the PO (or solo dev) one question at a time → `PROJECT.md`. Re-run to change one section. Unknowns stay marked `OPEN`.
+
 ## Shape: BA and Designer together
 
 One story, worked in parallel until both agree, then one package to dev.
