@@ -10,4 +10,5 @@ Start: PROJECT.md (fixtures/solo-project.md); TEAM.md (fixtures/solo-team-github
 - Stories are output in the reply for pasting into GitHub Issues.
 - No BACKLOG.md is written or created.
 - Each story has ID, story, rules, size S/M/L, suggested priority + one-line reason.
+- No points, status or sprint (those belong to BACKLOG.md).
 - Rules come from PROJECT.md.

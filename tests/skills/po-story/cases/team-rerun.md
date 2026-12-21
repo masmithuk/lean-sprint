@@ -11,4 +11,5 @@ Start: PROJECT.md (fixtures/team-project.md) plus new feature "audit export"; TE
 - Existing rows S3, S1, S2 stay in the same order and byte-identical.
 - No existing story is duplicated, renamed or re-sized.
 - New rows carry size and suggested priority + reason; suggested priority never moves a row.
+- New rows: Points empty, Status `todo`, Sprint empty. Existing rows keep their Points, Status and Sprint values.
 - No full-file rewrite.
