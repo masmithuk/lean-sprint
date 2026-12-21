@@ -62,7 +62,7 @@ Planning, standup, estimation: human only (ADR 0006).
 | Flows, wireframes, visual design, design system | **Human** | |
 | Microcopy, error messages | AI | `/design-copy` low |
 | Accessibility checklist | AI | `/design-a11y` low |
-| Screens → named components, states, edge cases | AI | `/design-handoff` low |
+| Screens → named components, states, edge cases | AI | `/design-handoff` ✓ low |
 
 Avoid AI full-page prototypes: many rounds, med–high cost.
 

@@ -2,6 +2,7 @@
 
 ## Unreleased
 - `/po-story`: `PROJECT.md` in, stories with rules out; `BACKLOG.md` (with points, status, sprint columns; points never filled) when `tracker: none` (#13, ADR 0013).
+- `/design-handoff`: story + criteria (or story ID) in, named components, states and feedback out; text only, both profiles (#25).
 
 ## 0.3.1 (2026-12-20)
 - `/brief`: interview continues after each answer until PROJECT.md is complete or the user accepts all suggestions (#55).

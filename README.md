@@ -24,6 +24,7 @@ Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, 
 | Everyone | `/handoff` | Work item → handoff note (`shape-dev`, `dev-qa`, `qa-dev`) |
 | BA | `/ba-criteria` | Story → acceptance criteria |
 | BA | `/ba-gaps` | Story, criteria, designs → missing rules and edge cases |
+| Designer | `/design-handoff` | Story + criteria (or story ID) → named components, states, feedback. Text only; you sketch |
 | Dev | `/dev-task` | One named function + its files → code |
 | Dev | `/dev-ask` | Narrowed code + exact error → cause and fix |
 | Dev | `/dev-tests` | Code just written → unit tests |
