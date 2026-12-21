@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- `/po-story`: `PROJECT.md` in, stories with rules out; `BACKLOG.md` when `tracker: none` (#13, ADR 0013).
 
 ## 0.3.1 (2026-12-20)
 - `/brief`: interview continues after each answer until PROJECT.md is complete or the user accepts all suggestions (#55).
