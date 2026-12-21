@@ -8,7 +8,7 @@
       "name": "lean-sprint",
       "source": "./plugin",
       "description": "Role-based, token-cheap skills for agile teams: PO, BA, PM/SM, designer, dev, QA.",
-      "version": "0.3.1"
+      "version": "0.4.0"
     }
   ]
 }
