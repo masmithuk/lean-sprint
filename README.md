@@ -25,6 +25,7 @@ Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, 
 | BA | `/ba-criteria` | Story → acceptance criteria |
 | BA | `/ba-gaps` | Story, criteria, designs → missing rules and edge cases |
 | Designer | `/design-handoff` | Story + criteria (or story ID) → named components, states, feedback. Text only; you sketch |
+| Dev | `/dev-plan` | Story + criteria + design handoff + files you paste → ordered tasks (one file, one function), ready for `/dev-task`. You confirm; it never explores the repo |
 | Dev | `/dev-task` | One named function + its files → code |
 | Dev | `/dev-ask` | Narrowed code + exact error → cause and fix |
 | Dev | `/dev-tests` | Code just written → unit tests |
