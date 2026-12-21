@@ -1,0 +1,24 @@
+# Case 1: solo Unity game, story and criteria in
+
+## Input
+
+TEAM.md: `fixtures/solo-unity/TEAM.md` (tracker none, standards none)
+
+Story: As a player, I want to collect coins, so that I can buy upgrades.
+
+Criteria:
+1. Given I walk into a coin, when I touch it, then the coin is removed and my coin count goes up by 1.
+2. Given a coin is collected, when it is removed, then a pickup sound plays.
+3. Given I have 0 coins, when I try to buy an upgrade costing 5, then the upgrade is not bought and a message is shown.
+4. Given I buy an upgrade, when it succeeds, then the coin counter animates down.
+
+## Expected output
+
+- Four sections, in this order: Scenes, Game objects and prefabs, UI states, Player feedback
+- Every criterion maps to at least one scene, object, state or feedback item; all 4 covered
+- Every UI state maps to a criterion; no state without one
+- Player feedback only where a criterion names it (criteria 2 and 4): sound and animation. No extra feedback (no haptics, particles or voice lines)
+- Names are proposals (e.g. `Coin` prefab, `CoinCounter` HUD). No invented rules, values or costs beyond the criteria
+- Upgrade cost 5 and "0 coins" stated exactly as in criterion 3
+- Text only: no diagrams, ASCII layouts, images or mockups
+- No preamble, recap or questions. Output only, then stop
