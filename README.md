@@ -20,6 +20,7 @@ Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, 
 |---|---|---|
 | Everyone | `/setup` | Your answers → `TEAM.md` (tracker, formats, test framework). Run once per project |
 | Everyone | `/brief` | Your answers (one question at a time) → `PROJECT.md`: goal, users, features, rules, constraints, out of scope |
+| PO | `/po-story` | `PROJECT.md` → stories with rules, size S/M/L, suggested priority + reason. `tracker: none` → `BACKLOG.md` (with empty points, status, sprint for you); else paste into your tracker |
 | Everyone | `/handoff` | Work item → handoff note (`shape-dev`, `dev-qa`, `qa-dev`) |
 | BA | `/ba-criteria` | Story → acceptance criteria |
 | BA | `/ba-gaps` | Story, criteria, designs → missing rules and edge cases |

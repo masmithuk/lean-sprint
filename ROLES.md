@@ -28,7 +28,7 @@ Why paste: skills are manual-only (ADR 0003), so the app may not run them by nam
 | Task | Who | Command |
 |---|---|---|
 | Vision, priority, trade-offs, acceptance | **Human** | |
-| Idea → epic + stories | AI | `/po-story` low |
+| `PROJECT.md` → stories with rules, size, suggested priority | AI | `/po-story` ✓ low |
 | Feedback/meeting notes → themes, actions | AI | `/po-digest` low |
 | Merged tickets → release notes + demo script | AI | `/po-release-notes` low |
 
