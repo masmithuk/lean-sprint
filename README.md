@@ -24,7 +24,7 @@ Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, 
 | Everyone | `/handoff` | Work item → handoff note (`shape-dev`, `dev-qa`, `qa-dev`) |
 | BA | `/ba-criteria` | All open stories, some IDs, or pasted text → acceptance criteria + gaps list; saved only after your yes |
 | BA | `/ba-gaps` | Story, criteria, designs → missing rules and edge cases |
-| Designer | `/design-handoff` | Story + criteria (or story ID) → named components, states, feedback. Text only; you sketch |
+| Designer | `/design-handoff` | Story + criteria (or story ID) → names, states, feedback and questions the criteria lack. Text only; you sketch. Saved only after your yes |
 | Architect | `/arch-decide` | `PROJECT.md` + story rules → decisions to choose → `ARCHITECTURE.md`. Never reads code |
 | Dev | `/dev-plan` | Story + criteria + design handoff → ordered tasks (one file, one function), ready for `/dev-task`. Reads file names (or paste them), never opens files. You confirm |
 | Dev | `/dev-task` | One named function + its files → code |
@@ -51,7 +51,7 @@ Claude app (non-technical roles): open a skill's `plugin/skills/<name>/SKILL.md`
 
 ## Your first feature
 
-One small feature, one fresh session per step:
+One small feature, one fresh session per step. Designing and building it yourself? Follow the [solo route](WORKFLOW.md#solo-route).
 
 1. **Shape:** `/po-story`, then `/ba-criteria` (all open stories) or `/ba-criteria S1`. Answer its gaps, sketch, `/ba-gaps S1`, then `/handoff shape-dev`.
 2. **Plan:** once per project, `/arch-decide` and choose. Then `/dev-plan S1` (no code yet: add "new project"). Confirm or edit the task list.

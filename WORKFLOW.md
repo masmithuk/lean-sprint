@@ -6,6 +6,21 @@ Discovery (PO) → Shape (BA + Designer together) → Refinement (all) → Archi
 
 Cost rises left to right, so early stages must produce sharp inputs.
 
+## Solo route
+
+One person designs and builds. `/design-handoff` is for when designer and dev are different people: skip it.
+
+Once per project: `/brief`, `/po-story`, `/ba-criteria` (all open), sketch the whole project, `/arch-decide`.
+
+Then one story at a time:
+
+1. New branch for the story.
+2. `/dev-plan <ID>`; confirm or edit the list.
+3. Run each `/dev-task` line in order, one at a time, each in a fresh session. Check it compiles and commit before the next.
+4. Do Unity editor steps by hand: create assets, attach scripts, set references.
+5. Play or run it. Errors: narrow, then `/dev-ask`.
+6. `/qa-cases`, then run the cases.
+
 ## Discovery: PO
 
 `/brief` interviews the PO (or solo dev) one question at a time → `PROJECT.md`. Re-run to change one section. Unknowns stay marked `OPEN`.
