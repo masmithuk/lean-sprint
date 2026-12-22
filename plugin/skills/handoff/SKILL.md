@@ -5,6 +5,7 @@ model: haiku
 effort: low
 ---
 Input: the work item (story, change or bug) pasted, and the handoff type: shape-dev, dev-qa or qa-dev. If the type is missing or not one of these, ask once.
+Cap (estimate of ~200k tokens a run): 1 work item, 500 lines. One pass, no loops. Over it, or asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
 
 Read TEAM.md, else ask once for any field the note needs. Never assume a tracker or standard.
 

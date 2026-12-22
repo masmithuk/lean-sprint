@@ -6,11 +6,22 @@ Make Claude warn before expensive work and suggest a cheaper split, in every ses
 
 Mostly input tokens: context re-read every turn. Many turns over a large context is expensive; long output isn't. General patterns, not measured on our sessions ([measuring.md](measuring.md)).
 
-| Cost | Work |
-|---|---|
-| High | Agentic implementation, debug loops, exploring unknown code, large refactors, multi-agent, big-diff review |
-| Med | Design/spikes, tests on legacy code, refining stories into tasks |
-| Low | Stories, criteria, backlog, ceremonies, commit/PR text, CI/CD (deterministic), docs from code in context |
+All token figures are estimates (rough guesses, not measured; includes re-read context).
+
+| Cost | Work | Estimate (tokens) | Who |
+|---|---|---|---|
+| High | Several agents at once | multiplies the rest | Not used |
+| High | Debug loop, fix-until-green | 300k-2M+ | Dev |
+| High | Finding where something lives in unfamiliar code | 200k-1M | Dev |
+| High | Watching builds or play tests | 200k+ | Dev |
+| High | Agentic implementation, large refactors, big-diff review | none yet | Dev |
+| Med | One function, files named | 50k-150k | AI |
+| Med | All stories in one run (about 10) | 50k-150k | AI |
+| Med | Design/spikes, tests on legacy code, refining stories into tasks | none yet | |
+| Low | One-shot text skill, one story | under 50k | AI |
+| Low | Stories, criteria, backlog, ceremonies, commit/PR text, CI/CD (deterministic), docs from code in context | none yet | |
+
+Hand-over limit: about 200k per run (estimate; owner can change it). Above it, a dev takes over. Skills enforce it as input caps (ADR 0017).
 
 If prices rise: least hit are deterministic tools, text work, short output, cached context. Most hit are agent loops, multi-agent runs, long sessions.
 

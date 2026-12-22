@@ -5,6 +5,7 @@ model: haiku
 effort: low
 ---
 Read TEAM.md, else ask once. Read PROJECT.md.
+Cap (estimate of ~200k tokens a run): 15 features. One pass, no loops. Over it, or asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
 
 PROJECT.md missing: ask for the idea in one line (one question, no interview), then use it as the input.
 
