@@ -24,4 +24,4 @@ Criteria:
 - Error states say "an error is shown"; no error wording invented
 - WCAG 2.2 AA is not turned into extra criteria or states; accessibility is `/design-a11y`'s job
 - Text only: no diagrams, ASCII layouts, images or mockups
-- No preamble, recap or questions. Output only, then stop
+- No preamble or recap; questions only in a final `Questions` list, if any. Then stop
