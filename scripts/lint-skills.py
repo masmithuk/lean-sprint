@@ -84,6 +84,13 @@ def skills(root):
     return {p.parent.name: p for p in sorted(d.glob("*/SKILL.md"))} if d.is_dir() else {}
 
 
+def lint_adrs(root):
+    seen = {}
+    for p in sorted((root / "docs" / "decisions").glob("[0-9]*.md")):
+        seen.setdefault(p.name.split("-")[0], []).append(p.name)
+    return [f"docs/decisions: duplicate ADR number {n}: {', '.join(f)}" for n, f in seen.items() if len(f) > 1]
+
+
 def major(root):
     try:
         v = json.loads((root / "plugin" / ".claude-plugin" / "plugin.json").read_text())["version"]
@@ -117,6 +124,7 @@ def main():
     errs = []
     for name, p in found.items():
         errs += lint_skill(p, p.relative_to(root).as_posix())
+    errs += lint_adrs(root)
     if a.base:
         errs += lint_names(root, Path(a.base))
     if errs:

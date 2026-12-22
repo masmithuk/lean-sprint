@@ -211,4 +211,9 @@ check "added skill without bump passes" 0
 new; good ba-criteria; BASE=$(mktemp -d)
 check "base with no plugin (first release) passes" 0
 
+# --- ADR numbers are unique (#79) ---
+adr() { mkdir -p "$T/docs/decisions"; echo "# $1" > "$T/docs/decisions/$1.md"; }
+new; adr 0001-a; adr 0002-b; adr TEMPLATE; check "distinct ADR numbers pass" 0
+new; adr 0020-a; adr 0020-b; check "duplicate ADR number fails, names both" 1 "0020-a.md" "0020-b.md"
+
 echo; echo "$PASS passed, $FAIL failed"; [ $FAIL -eq 0 ]

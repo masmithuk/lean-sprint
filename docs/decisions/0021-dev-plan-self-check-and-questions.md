@@ -1,4 +1,4 @@
-# 0020 /dev-plan checks its draft once and asks about missing rules
+# 0021 /dev-plan checks its draft once and asks about missing rules
 
 Status: Accepted · Date: 2026-12-22 · Extends 0014; replaces its effort
 
