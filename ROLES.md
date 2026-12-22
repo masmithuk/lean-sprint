@@ -6,6 +6,8 @@ Who does each task (**Human** or AI), which command, how to run it. Commands mar
 - Each command picks its own model and effort in Claude Code (cheapest that works).
 - Commands read `TEAM.md`, else ask once. Override per call: `/ba-criteria format=gherkin`.
 
+**Rule:** AI does every cheap step (small known input, one pass, saving its own output after a yes); expensive ones (searching code, debug loops, builds) go to a dev in one line: what, why, what to paste back (ADR 0016).
+
 ## Running a command
 
 | You | Where | How |
@@ -76,7 +78,7 @@ Avoid AI full-page prototypes: many rounds, med–high cost.
 | Main code review (design, rules, access); owner restates what a high-risk change does before merge | **Human** | |
 | Rename, extract, move | **IDE tools** (0 tokens) | |
 | CLAUDE.md for a project | AI drafts, dev checks | `/dev-claude-md` low |
-| Story + criteria + handoff + pasted file list → ordered one-function tasks | AI drafts, dev confirms | `/dev-plan` ✓ low |
+| Story + criteria + handoff + file names → ordered one-function tasks | AI drafts, dev confirms | `/dev-plan` ✓ low |
 | One named function, files given | AI | `/dev-task` ✓ med |
 | Narrowed code + exact error → cause, fix | AI | `/dev-ask` ✓ low |
 | Unit tests for code just written | AI | `/dev-tests` ✓ med |

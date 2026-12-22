@@ -9,6 +9,7 @@ Status: skills being built; see CHANGELOG.md.
 - Fewest words, no lost information. Applies to docs, skills, ADRs, output. Prefer tables and one-liners.
 - Ask before anything costly (big reads, many files, rewrites). Propose in one line.
 - Read only the doc your task needs (index below). Don't scan the repo.
+- Skills: AI does every cheap step (small known input, one pass, saving its own output after a yes); expensive ones (searching code, debug loops, builds) go to a dev in one line: what, why, what to paste back (ADR 0016).
 - Skills: follow docs/SKILL-CONVENTIONS.md. No subagents, hooks or loops.
 - Done = docs/DONE.md: documented in the KB and measured. No exceptions.
 - Tests first: write eval cases or script tests before the code (docs/testing.md).
