@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+
+## 0.5.0 (2026-12-22)
 - Skills read and write GitHub stories with `gh api` (REST), so lookup works in Claude app and cloud sessions; lint rejects `gh issue`, `gh pr`, `gh api graphql` (#64).
 - `/ba-criteria` does all open stories in one run with a Gaps list; it, `/ba-gaps` and `/dev-plan` read stories from GitHub or `BACKLOG.md`; `/ba-criteria` and `/po-story` write only after a yes (#62, ADR 0015).
 
