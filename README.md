@@ -22,6 +22,7 @@ Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, 
 | Everyone | `/brief` | Your answers (one question at a time) → `PROJECT.md`: goal, users, features, rules, constraints, out of scope |
 | PO | `/po-story` | `PROJECT.md` → stories with rules, size S/M/L, suggested priority + reason. `tracker: none` → `BACKLOG.md` (with empty points, status, sprint for you); GitHub → issues after your yes; else paste into your tracker |
 | Everyone | `/handoff` | Work item → handoff note (`shape-dev`, `dev-qa`, `qa-dev`) |
+| Everyone | `/standup` | Tracker + commit titles → your yesterday, today, blocked. `team` → everyone, blockers first; `team message` → text to paste. Sends nothing |
 | BA | `/ba-criteria` | All open stories, some IDs, or pasted text → acceptance criteria + gaps list; saved only after your yes |
 | BA | `/ba-gaps` | Story, criteria, designs → missing rules and edge cases |
 | Designer | `/design-handoff` | Story + criteria (or story ID) → names, states, feedback and questions the criteria lack. Text only; you sketch. Saved only after your yes |
