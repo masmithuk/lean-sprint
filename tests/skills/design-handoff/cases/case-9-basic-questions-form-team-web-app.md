@@ -11,7 +11,7 @@ Criteria:
 
 ## Expected output
 
-- Three sections, then `Questions` last
+- Sections with something to name, then `Questions` last
 - Questions ask what the user sees on success, invalid input and save failure
 - No state added without a criterion; no invented message
 - No game questions (aiming, sound per shot, recoil)

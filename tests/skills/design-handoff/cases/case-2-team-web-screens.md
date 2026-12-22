@@ -20,8 +20,8 @@ Criteria:
 - States per screen: Members page (Admin, non-Admin); Invite dialog (empty, invalid email error, already-invited error, sent); Join page (valid, expired)
 - Every criterion maps to a screen state; all 6 covered; every state has a criterion
 - Named components in PascalCase, each with its states (e.g. `InviteButton`, `InviteDialog`, `EmailField`, `RoleSelect`, `ErrorMessage`, `ExpiredBanner`)
-- Role Editor and the 7-day expiry stated exactly
-- Error states say "an error is shown"; no error wording invented
+- Criteria cited by number; no criterion text, value or outcome restated
+- No error wording invented
 - WCAG 2.2 AA is not turned into extra criteria or states; accessibility is `/design-a11y`'s job
 - Text only: no diagrams, ASCII layouts, images or mockups
 - No preamble or recap; questions only in a final `Questions` list, if any. Then stop
