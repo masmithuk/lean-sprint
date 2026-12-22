@@ -1,4 +1,5 @@
 command,model,est_tokens,source
+arch-decide,sonnet,<50k,estimate
 ba-criteria,haiku,50k-150k,estimate
 ba-gaps,haiku,50k-150k,estimate
 brief,sonnet,50k-150k,estimate
