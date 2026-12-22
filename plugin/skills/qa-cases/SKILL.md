@@ -5,7 +5,7 @@ model: haiku
 effort: low
 ---
 Input: the acceptance criteria, passed or pasted.
-Cap (estimate of ~200k tokens a run): criteria for 15 stories. One pass, no loops. Over it, or asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
+Cap (estimate of ~200k tokens a run): criteria for 15 stories. One pass, no loops. Over 15: do the first 15, then one line (the exception to step 6): `Not done: <IDs>. Next: /qa-cases <their criteria>`. Asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
 1. No criteria given: reply with one line asking for them. Write nothing else. Stop.
 2. Read `TEAM.md` for `tracker` (case format). Missing: ask once, one line, for the format only.
 3. One or more cases per criterion. Each: id, title, numbered steps, one expected result.

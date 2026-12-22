@@ -21,7 +21,7 @@ All token figures are estimates (rough guesses, not measured; includes re-read c
 | Low | One-shot text skill, one story | under 50k | AI |
 | Low | Stories, criteria, backlog, ceremonies, commit/PR text, CI/CD (deterministic), docs from code in context | none yet | |
 
-Hand-over limit: about 200k per run (estimate; owner can change it). Above it, a dev takes over. Skills enforce it as input caps (ADR 0017).
+Hand-over limit: about 200k per run (estimate; owner can change it). Above it, a dev takes over. Skills enforce it as input caps (ADR 0017); over 15 items, text batch skills do the first 15 and name the rest (ADR 0018).
 
 If prices rise: least hit are deterministic tools, text work, short output, cached context. Most hit are agent loops, multi-agent runs, long sessions.
 

@@ -5,7 +5,7 @@ model: sonnet
 effort: low
 ---
 Interview the user, one question at a time, to fill PROJECT.md. Read TEAM.md, else ask once.
-Cap (estimate of ~200k tokens a run): 500 pasted lines. One pass, no loops. Over it, or asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
+Cap (estimate of ~200k tokens a run): 500 pasted lines. No loops. Over it, or asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
 
 First reply with no PROJECT.md, one line: about 7 sections, one question at a time, "skip" or "not sure" are fine, "take your suggestions" ends it early. Then ask question 1.
 
