@@ -15,4 +15,4 @@ Rules: potion heals 25 HP; health never exceeds max 100; potion is consumed on p
 - Values stated exactly (25, 100)
 - No rule invented beyond the input (no sound, VFX, inventory)
 - No preamble, recap or questions. Criteria, then a Gaps list (ID + short question) only if a rule or value is missing; no save question (pasted).
-- Last line of the reply, once, outside any file or code block: `Next: answer any Gaps and sketch the screens, then /ba-gaps <ID> with the sketches`
+- Last line of the reply, once, outside any file or code block: `Next: answer any Gaps and sketch the screens, then team: /ba-gaps <ID> with the sketches; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`

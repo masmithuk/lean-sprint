@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Comment lookups trust only collaborators and name skipped authors; `/ba-criteria` and `/ba-gaps` `Next:` lines give team and solo routes; `/dev-plan` with no handoff asks about missing feedback (#88).
 
 ## 0.7.0 (2026-12-22)
 - `/design-handoff` outputs only what the criteria lack, looks up stories, takes answers and saves the handoff after a yes; `/dev-plan` reads it; solo route in WORKFLOW.md (#69, ADR 0023).
