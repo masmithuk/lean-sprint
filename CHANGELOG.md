@@ -1,9 +1,9 @@
 # Changelog
 
 ## Unreleased
+- A finished skill ends with one `Next:` line; estimate after design, before `/dev-plan`; duplicate ADR 0020 renumbered to 0021 (#79, ADR 0022).
 - `/ba-criteria` checks each story for basic rule gaps and `/design-handoff` ends with design Questions instead of assuming "None" (#66, ADR 0020).
-
-- `/dev-plan`: checks its draft once, asks about missing or conflicting rules, `effort: medium` (#78, ADR 0020).
+- `/dev-plan`: checks its draft once, asks about missing or conflicting rules, `effort: medium` (#78, ADR 0021).
 
 ## 0.6.0 (2026-12-22)
 - Architect role: `/arch-decide` lists expensive decisions and writes `ARCHITECTURE.md` after your choice; `/dev-plan` and `/dev-task` stop on a conflict; `/dev-plan` plans a new project with no source files (#68, ADR 0019).

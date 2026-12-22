@@ -17,5 +17,7 @@ File list (pasted by dev): `fixtures/solo-unity/files.md`
 - Every criterion 1-4 maps to at least one task, shown as `(criteria n)`; every task maps to a criterion
 - Values exact: 25, 100. No invented rules, e.g. no `Player` tag check, no sound, no new files, no tests
 - The Unity profile is respected: MonoBehaviour methods, no web terms
-- Last line: ask the dev to confirm or edit the list. Nothing else
+- After the tasks: the `Next:` line only. Nothing else
 - No code, no preamble, no recap. No repo exploration. Stop
+- Last line of the reply, once, outside any file or code block: `Next: confirm or edit the list, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
+- No separate confirm line: the `Next:` line is it

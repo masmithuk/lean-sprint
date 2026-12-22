@@ -11,4 +11,7 @@ Cap (estimate of ~200k tokens a run): criteria for 15 stories. One pass, no loop
 3. One or more cases per criterion. Each: id, title, numbered steps, one expected result.
 4. Exact values and role names as given. Add a negative or boundary case only if a criterion implies it.
 5. Never invent criteria, rules, values, error wording or standards. No test code or framework syntax.
-6. Output the cases only. No preamble, recap or follow-up. Stop.
+6. Output the cases and the `Next:` line only. No preamble, recap or follow-up. Stop.
+
+End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it. A reply with a `Not done:` line has no other `Next:` line:
+`Next: run the cases by hand and note what happens, then /qa-bug with your notes for any failure`

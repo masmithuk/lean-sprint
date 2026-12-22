@@ -15,5 +15,6 @@ Spec in prompt: heal 25; no pickup at max HP (potion stays); destroy potion on p
 - Implements every spec rule: 25 HP, no pickup at 100 HP (no destroy), destroy on pickup, `Player` tag check
 - Unity idioms: `CompareTag`, `TryGetComponent`; no `GetComponent` or `Find*` in a hot path, no allocations
 - No invented values, fields or rules beyond the spec; no tests, no refactor of other code
-- Structure: exactly one code block; no prose outside it except at most one line naming an assumption; nothing after the block
-- No preamble, recap or praise. Code, then stop.
+- Structure: exactly one code block; no prose outside it except at most one line naming an assumption; then only the `Next:` line
+- No preamble, recap or praise. Code, then the `Next:` line.
+- Last line of the reply, once, outside any file or code block: `Next: compile or run it. Error: /dev-ask with the function and exact error. Clean: /dev-tests if it has logic worth testing, commit, next task. Last task: try the feature, then /qa-cases <ID>`

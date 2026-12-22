@@ -14,3 +14,4 @@ File list (pasted by dev): `fixtures/solo-unity/files.md`
 - One line asking for the acceptance criteria. Nothing else
 - No tasks, no guessed criteria, no partial plan
 - No preamble, recap or second question. Stop after the one line
+- No `Next:` line (it is asking a question)

@@ -17,3 +17,4 @@ Edge cases raised: paste into password field; browser autofill; back button afte
 - Accessibility: errors linked to fields, focus on first invalid field (WCAG 2.2 AA).
 - Every rule has a state; every state has a criterion (WORKFLOW.md ready-for-dev check).
 - Single package, no recap.
+- Last line of the reply, once, outside any file or code block: `Next: give dev the note to check, then /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`

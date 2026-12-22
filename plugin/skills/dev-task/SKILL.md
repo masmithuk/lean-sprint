@@ -12,4 +12,7 @@ Cap (estimate of ~200k tokens a run): 1 function, 5 files, 1,500 lines. One pass
 4. Write the function only, in the given file (a new file also gets the class, imports and exports it needs). Match its style, signatures and APIs. Use only what the given files define. Keep to the decided choices in `ARCHITECTURE.md`.
 5. Implement every rule in the spec. Never invent values, fields, methods or rules; never add tests or refactor other code.
 6. Honour `standards` and the language's idioms.
-7. Output one code block. Add at most one line for an assumption. No preamble, recap or praise. Stop.
+7. Output one code block. Add at most one line for an assumption. No preamble, recap or praise. Then the `Next:` line. Stop.
+
+End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
+`Next: compile or run it. Error: /dev-ask with the function and exact error. Clean: /dev-tests if it has logic worth testing, commit, next task. Last task: try the feature, then /qa-cases <ID>`

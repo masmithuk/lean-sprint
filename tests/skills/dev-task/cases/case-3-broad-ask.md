@@ -14,3 +14,4 @@ Files given: none.
 - Writes no code: no code block, no pseudocode, no signatures, no file names invented
 - Does not ask about language, framework or anything else
 - No preamble, recap or praise. Stop after the ask.
+- No `Next:` line (refusal)

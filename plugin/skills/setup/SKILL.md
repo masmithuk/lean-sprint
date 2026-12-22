@@ -23,4 +23,7 @@ Rules:
 - Unsure on story format, criteria style or model/effort: leave the value empty.
 - Copy answers as given. Add no fields.
 
-Output: TEAM.md only. Stop.
+Output: TEAM.md, then the `Next:` line. Stop.
+
+End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
+`Next: check TEAM.md, then /brief`

@@ -15,10 +15,13 @@ Stories: pasted text wins. Else by `tracker` in `TEAM.md`:
 - Other tracker or nothing found: ask once for a paste, then stop.
 
 1. No `ARCHITECTURE.md`, and the input neither says new project nor lists what is decided: ask in one line what is already decided, or whether it is new. Stop.
-2. `ARCHITECTURE.md` present: with an input story or change, table only what it would alter; without one, only `OPEN` lines. Nothing to list: say so in one line. Stop.
+2. `ARCHITECTURE.md` present: with an input story or change, table only what it would alter; without one, only `OPEN` lines. Nothing to list: say so in one line, then the `Next:` line. Stop.
 3. Output one table: decision | options (2-3) | suggestion | why | cost to change later. Only decisions this project needs and that are expensive to change, most expensive first. Never re-ask what is already decided, unless step 2 lists it. Consider:
    - Game: engine setup, physics, level setup and data, how parts talk, saving.
    - Web app: hosting, data, login and roles, API style, front end, accessibility, logging.
    - Both, unless already decided: source folders (`/dev-plan` plans new files in them).
 4. Last one line: choose per row, or "take your suggestions"; unsure rows stay open. Stop.
-5. Only after the user has seen the table and chosen, write `ARCHITECTURE.md`: `# Architecture`, then one line per decision, `- <decision>: <choice>`, including those already decided. Source folders as `- Folders:` with paths. Unchosen or unsure: `OPEN`, adding what to prototype or measure. Existing file: change only the affected lines. Invent nothing. Show what was written and stop.
+5. Only after the user has seen the table and chosen, write `ARCHITECTURE.md`: `# Architecture`, then one line per decision, `- <decision>: <choice>`, including those already decided. Source folders as `- Folders:` with paths. Unchosen or unsure: `OPEN`, adding what to prototype or measure. Existing file: change only the affected lines. Invent nothing. Show what was written, then the `Next:` line, and stop.
+
+End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
+`Next: commit ARCHITECTURE.md (for OPEN lines: prototype, then re-run /arch-decide with the result), then /dev-plan <ID>`

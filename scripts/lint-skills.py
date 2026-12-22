@@ -18,6 +18,8 @@ BANNED = {
 }
 # GraphQL-backed gh commands fail in app sessions (#64). Matched anywhere, negated or not.
 GRAPHQL = re.compile(r"\bgh\s+(issue|pr|api\s+graphql)\b")
+# Each skill ends its reply with a next step (#79); a mid-line `Next:` does not count.
+NEXT = re.compile(r"^\s*`?Next: \S")
 BLOCK = {">", "|", ">-", "|-", ">+", "|+"}
 
 
@@ -72,6 +74,8 @@ def lint_skill(path, rel):
         errs.append("description must be one line")
     if "hooks" in k:
         errs.append("hook not allowed: hooks key in frontmatter")
+    if not any(NEXT.match(ln) for ln in body):
+        errs.append("a line starting `Next:` required")
     for name in sorted(banned_hits(body)):
         errs.append(f"{name} instruction not allowed")
     for cmd in sorted({" ".join(m.group(0).split()) for m in GRAPHQL.finditer(path.read_text(encoding="utf-8"))}):
@@ -82,6 +86,13 @@ def lint_skill(path, rel):
 def skills(root):
     d = root / "plugin" / "skills"
     return {p.parent.name: p for p in sorted(d.glob("*/SKILL.md"))} if d.is_dir() else {}
+
+
+def lint_adrs(root):
+    seen = {}
+    for p in sorted((root / "docs" / "decisions").glob("[0-9]*.md")):
+        seen.setdefault(p.name.split("-")[0], []).append(p.name)
+    return [f"docs/decisions: duplicate ADR number {n}: {', '.join(f)}" for n, f in seen.items() if len(f) > 1]
 
 
 def major(root):
@@ -117,6 +128,7 @@ def main():
     errs = []
     for name, p in found.items():
         errs += lint_skill(p, p.relative_to(root).as_posix())
+    errs += lint_adrs(root)
     if a.base:
         errs += lint_names(root, Path(a.base))
     if errs:

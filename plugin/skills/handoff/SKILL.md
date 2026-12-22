@@ -39,4 +39,12 @@ Rules:
 - No recap of the story.
 - shape-dev only: every rule has a state; every state has a criterion.
 
-Output: the note only. Stop.
+Output: the note and its `Next:` line only. Stop.
+
+End a finished reply (not asking, refusing or handing over) with the one line for its type, last, never in a file, comment or code block; don't run it:
+- shape-dev:
+  `Next: give dev the note to check, then /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+- dev-qa:
+  `Next: give QA the note, then /qa-cases with the acceptance criteria`
+- qa-dev:
+  `Next: dev narrows it to one function, then /dev-ask with that function and the exact error`

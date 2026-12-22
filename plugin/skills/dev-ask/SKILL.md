@@ -11,4 +11,7 @@ Cap (estimate of ~200k tokens a run): 1 function, 300 lines. One pass, no loops.
 3. Read only what is given. Never explore the repo.
 4. Output: the one most likely cause (one or two lines), then one fix as one code block. Use only what the given code and context define; never invent fields, methods or files.
 5. Honour `standards` and the language's idioms. No other causes, no refactor, no tests.
-6. At most one line for an assumption; a fix that picks behaviour the code does not define (e.g. raise vs default) must name it there. No preamble, recap, praise or follow-up offer. Stop.
+6. At most one line for an assumption; a fix that picks behaviour the code does not define (e.g. raise vs default) must name it there. No preamble, recap, praise or follow-up offer. Then the `Next:` line. Stop.
+
+End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
+`Next: apply the fix and run it again; still failing: /dev-ask with the function and the new exact error`

@@ -19,4 +19,7 @@ Cap (estimate of ~200k tokens a run): 1 bug, 300 lines. One pass, no loops. Over
    - Actual: one line.
    - Environment: build, OS, engine or browser, versions as given. Omit what is unknown.
 7. Never invent steps, values, expected behaviour, environment, severity or root cause.
-8. No preamble, recap or follow-up question beyond rule 2 or 5. Stop after the report.
+8. No preamble, recap or follow-up question beyond rule 2 or 5. The `Next:` line goes last. Stop.
+
+End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
+`Next: dev narrows it to one function, then /dev-ask with that function and the exact error`
