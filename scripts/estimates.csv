@@ -1,0 +1,14 @@
+command,model,est_tokens,source
+ba-criteria,haiku,50k-150k,estimate
+ba-gaps,haiku,50k-150k,estimate
+brief,sonnet,50k-150k,estimate
+design-handoff,haiku,<50k,estimate
+dev-ask,sonnet,50k-150k,estimate
+dev-plan,sonnet,<50k,estimate
+dev-task,sonnet,50k-150k,estimate
+dev-tests,sonnet,50k-150k,estimate
+handoff,haiku,<50k,estimate
+po-story,haiku,50k-150k,estimate
+qa-bug,haiku,<50k,estimate
+qa-cases,haiku,<50k,estimate
+setup,haiku,<50k,estimate

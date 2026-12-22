@@ -5,6 +5,7 @@ model: sonnet
 effort: medium
 ---
 Input: one named function, its spec, and the files it touches, passed by path or pasted.
+Cap (estimate of ~200k tokens a run): 1 function, 5 files, 1,500 lines. One pass, no loops. Over it, or asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
 1. Not one named function with files given (e.g. "build the inventory feature"): reply one line refusing, ask for one named function and its files. No code, no plan, no other question.
 2. Read `TEAM.md` only for `standards`. If TEAM.md is missing, ask once, in one message, for language and framework, then proceed.
 3. Read only the given files. Never explore the repo. A file marked `(new file)` counts as given: create it. If it already exists, read it and add to it; never overwrite.

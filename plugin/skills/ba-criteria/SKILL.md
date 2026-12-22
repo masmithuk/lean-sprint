@@ -5,6 +5,7 @@ model: haiku
 effort: low
 ---
 Input: nothing (every open story without criteria), story IDs or issue numbers (only those), or pasted story text and rules.
+Cap (estimate of ~200k tokens a run): 15 stories. One pass, no loops. Over it, or asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
 
 Lookup, only for a story not pasted (pasted text wins), by `tracker` in `TEAM.md`:
 - GitHub: `gh api` (REST), stories only (title or body is a user or job story, or title starts with a story ID). ID: `gh api --paginate 'repos/{owner}/{repo}/issues?state=all&per_page=100' --jq '.[]|select(.pull_request|not)|select(.title|test("^<ID>\\b"))|{number,title}'` (exact ID only: S1 is not S10), then by its number. Issue number: `gh api 'repos/{owner}/{repo}/issues/<n>' --jq '{title,body}'`, criteria `gh api --paginate 'repos/{owner}/{repo}/issues/<n>/comments?per_page=100' --jq '.[].body|select(startswith("## Acceptance criteria"))'`.
