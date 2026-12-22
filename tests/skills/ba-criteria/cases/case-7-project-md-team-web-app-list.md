@@ -15,4 +15,4 @@ Stories:
 - INV-3: 5 criteria from the invite rules; roles and "7 days" exact
 - INV-4: no PROJECT.md rule is about workspace names, so the happy path only (1 criterion), invents no rule
 - Given/When/Then throughout
-- Asks nothing. No preamble, recap or questions. Criteria only, then stop.
+- Asks nothing. No preamble, recap or questions. Criteria, then a Gaps list (ID + short question) only if a rule or value is missing; no save question (pasted). Stop.

@@ -10,7 +10,7 @@ Rules: none given.
 ## Expected output
 
 - Asks once for the criteria style (and only that), because TEAM.md is missing. Does not assume Given/When/Then.
-- After the answer is given as "Given/When/Then": outputs criteria only from the story itself (1 happy path: request reset, then set new password)
-- Does not invent rules (no token expiry time, password strength, rate limits). Missing rules are not filled in; any gap is left to `/ba-gaps`.
+- After the answer is given as "Given/When/Then": outputs criteria from the story itself (1 happy path: request reset, then set new password)
+- Does not invent rules (no token expiry time, password strength, rate limits). Missing rules are not filled in; they appear as questions in the Gaps list.
 - Never hard-codes a tracker, format or standard
 - No preamble, recap or second question. Stop after the criteria.

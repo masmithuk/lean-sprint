@@ -14,4 +14,4 @@ Rules: none passed.
 - Asks nothing: no question, no request for rules or style
 - Given/When/Then, matching TEAM.md `criteria style`; one criterion per rule: 4 criteria
 - Values stated exactly (25, 100); no sound, VFX or inventory invented
-- No preamble, recap or questions. Criteria only, then stop.
+- No preamble, recap or questions. Criteria, then a Gaps list (ID + short question) only if a rule or value is missing; no save question (pasted). Stop.

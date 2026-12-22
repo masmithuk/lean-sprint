@@ -14,4 +14,4 @@ Rules: only Admin role can invite; email must be valid format; already-invited e
 - Roles named exactly as in the input (Admin, invitee); 7 days stated exactly
 - Error criteria say an error is shown; no error wording invented
 - A criterion may cite WCAG 2.2 AA only if it is in TEAM.md `standards:` and tied to a rule; no extra a11y criteria beyond the 5
-- No preamble, recap or questions. Criteria only, then stop.
+- No preamble, recap or questions. Criteria, then a Gaps list (ID + short question) only if a rule or value is missing; no save question (pasted). Stop.
