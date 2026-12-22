@@ -17,6 +17,21 @@ Who does each task (**Human** or AI), which command, how to run it. Commands mar
 
 Why paste: skills are manual-only (ADR 0003), so the app may not run them by name. *Untested: confirm on first skill.*
 
+## Owners
+
+Each output has one owner, a person, never AI, who checks it before it is used. Names: `owners` in `TEAM.md` (ADR 0024).
+
+| Output | Owner (`owners` role) | Checks |
+|---|---|---|
+| `TEAM.md`, release | PM or team lead (`pm`) | Fields are true; release is ready |
+| `PROJECT.md`, stories, priority | PO (`po`) | Right goal, right order |
+| Criteria, gaps | BA (`ba`); PO answers rule questions | Every rule covered, no gap open |
+| Sketches, design handoff | Designer (`designer`) | Every state has a design |
+| `ARCHITECTURE.md` | Architect / tech lead (`architect`) | Choices fit the stories |
+| Dev plan, code, unit tests | Dev on the story (`dev`) | Plan covers the criteria; code run, tests pass |
+| Code review | Another dev; solo: same person, after a break | Design, rules, access |
+| Test cases, bug reports | QA (`qa`) | Every criterion tested |
+
 ## Everyone
 
 | Task | Who | Command |
