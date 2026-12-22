@@ -6,7 +6,7 @@ Tracked as [issues](https://github.com/masmithuk/lean-sprint/issues), one milest
 
 1. Tooling and checks: lint, eval runner and `scripts/usage` first, since skills are test-first and measured
 2. Foundation skills: `/setup`, `/handoff`
-3. Role skills, one role at a time (ROLES.md), incl. ceremony extensions:
+3. Role skills, one role at a time (ROLES.md), incl. the Architect role (`/arch-decide`, ADR 0019) and ceremony extensions:
 
 | Ceremony | AI part | Via |
 |---|---|---|

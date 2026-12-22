@@ -1,7 +1,7 @@
 # Workflow
 
 ```
-Discovery (PO) → Shape (BA + Designer together) → Refinement (all) → Build (Dev) → Test (QA) → Release (PM, all)
+Discovery (PO) → Shape (BA + Designer together) → Refinement (all) → Architecture (Architect) → Build (Dev) → Test (QA) → Release (PM, all)
 ```
 
 Cost rises left to right, so early stages must produce sharp inputs.
@@ -23,6 +23,10 @@ One story, worked in parallel until both agree, then one package to dev.
 | `/ba-gaps` on the sketches: missing states, rules with no screen | `/design-a11y`, `/design-copy` on the criteria |
 
 Ready for dev = criteria and screens match: every rule has a state, every state has a criterion.
+
+## Architecture: Architect
+
+Once per project, after criteria and sketches, before the first `/dev-plan`: `/arch-decide` lists the expensive-to-change decisions; you choose; it writes `ARCHITECTURE.md`. Again only when a story would change a decision. `/dev-plan` and `/dev-task` stop on a conflict.
 
 ## Handoffs (`/handoff <from>-<to>`)
 

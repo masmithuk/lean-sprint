@@ -68,6 +68,15 @@ Planning, standup, estimation: human only (ADR 0006).
 
 Avoid AI full-page prototypes: many rounds, med–high cost.
 
+## Architect / tech lead
+
+Solo: you.
+
+| Task | Who | Command |
+|---|---|---|
+| Choose decisions; prototype or measure uncertain ones; report what existing code decides | **Human** | |
+| `PROJECT.md` + story rules → decisions with options; `ARCHITECTURE.md` after the choice; flag conflicting stories | AI suggests, human chooses | `/arch-decide` ✓ low |
+
 ## Developer
 
 | Task | Who | Command |
