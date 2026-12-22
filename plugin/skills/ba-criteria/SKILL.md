@@ -1,5 +1,5 @@
 ---
-description: When stories need acceptance criteria: nothing (all open), IDs or pasted text in, criteria and gaps out; saved only after a yes.
+description: When stories need acceptance criteria: nothing (all open), IDs or pasted text in, criteria and gaps out; answered gaps update them; saved only after a yes.
 disable-model-invocation: true
 model: haiku
 effort: low
@@ -25,6 +25,12 @@ No argument and nothing without criteria: say so in one line. Stop.
 8. Output criteria and Gaps only. No preamble or recap. Ask nothing PROJECT.md or the input covers.
 9. Only if stories were looked up: ask once, "Save criteria to the tracker?" Write nothing without a yes. Stop.
 
-On yes, never changing existing text:
+When the user answers Gaps:
+- Output only the affected story blocks, updated, then `Gaps` still open.
+- `PROJECT.md` present: ask once, "Add these rules to PROJECT.md?" Stories looked up: same line also asks to save the criteria. Write nothing without a yes. Stop.
+- On yes: add each new rule under `## Rules`, leaving existing lines unchanged. An answer that contradicts a rule: name the conflict in one line, don't add it.
+- Re-saving criteria: GitHub, a new comment with the full block; `BACKLOG.md`, replace only that story's `## Criteria: <ID>` section.
+
+On yes, never changing existing text (re-saves above excepted):
 - GitHub: per story, `gh api 'repos/{owner}/{repo}/issues/<n>/comments' -f body=…`, body = `## Acceptance criteria` and its block.
 - `BACKLOG.md`: append `## Criteria: <ID>` and its block below the table.
