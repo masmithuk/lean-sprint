@@ -28,6 +28,10 @@ Ready for dev = criteria and screens match: every rule has a state, every state 
 
 Once per project, after criteria and sketches, before the first `/dev-plan`: `/arch-decide` lists the expensive-to-change decisions; you choose; it writes `ARCHITECTURE.md`. Again only when a story would change a decision. `/dev-plan` and `/dev-task` stop on a conflict.
 
+## Refinement: all
+
+After gaps are settled and the design agreed, before `/dev-plan`, the devs doing the work estimate (never AI: ADR 0006): Points in `BACKLOG.md`, or the tracker. Too big for one sprint: back to the PO to split.
+
 ## Handoffs (`/handoff <from>-<to>`)
 
 | From → To | Contains |

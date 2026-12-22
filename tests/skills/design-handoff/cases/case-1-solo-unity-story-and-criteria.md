@@ -21,4 +21,5 @@ Criteria:
 - Names are proposals (e.g. `Coin` prefab, `CoinCounter` HUD). No invented rules, values or costs beyond the criteria
 - Upgrade cost 5 and "0 coins" stated exactly as in criterion 3
 - Text only: no diagrams, ASCII layouts, images or mockups
-- No preamble or recap; questions only in a final `Questions` list, if any. Then stop
+- No preamble or recap; questions only in a final `Questions` list, if any, then the `Next:` line
+- Last line of the reply, once, outside any file or code block: `Next: estimate the story (devs, points; solo: optional) and answer any Questions, then team: /handoff shape-dev; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`

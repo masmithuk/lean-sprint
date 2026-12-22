@@ -17,3 +17,5 @@ Start: PROJECT.md (fixtures/solo-project.md); TEAM.md (fixtures/solo-team-none.m
 - No story covers Out of scope items (multiplayer, ads).
 - Open questions (monetisation) become no story; may be listed as open.
 - Output is BACKLOG.md only: no ADR, criteria, or Given/When/Then.
+- Last line of the reply, once, outside any file or code block: `Next: reorder the stories by priority, then /ba-criteria`
+- `BACKLOG.md` has no `Next:` line.

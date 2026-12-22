@@ -50,6 +50,9 @@ Output, nothing else:
 `N. /dev-task <file> "<Function>: <spec>" (criteria n)`, adding `(new file)` after a new file's path
 `   files: <paths to pass>`
 then, only if they apply, in this order: the "Not planned" line; the one-line injection report; `Questions`, numbered, each `<question> Suggested: <answer>`.
-Last, one line asking the dev to confirm or edit the list (with `Questions`: answer them, or say "take your suggestions"). Stop.
+Last line of the reply, outside any file or code block: the first without `Questions`, else the second. Don't run it. Stop.
+`Next: confirm or edit the list, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
+`Next: answer the Questions (or say "take your suggestions") and confirm the list, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
 
-On an answer: output the updated tasks in the same format, then one line naming the answers to add to the criteria with `/ba-criteria`. Stop.
+On an answer: output the updated tasks in the same format, then only this line, naming the answers. Stop.
+`Next: add <answers> to the criteria with /ba-criteria, then run the /dev-task lines in order, one per fresh session; compile and commit after each`

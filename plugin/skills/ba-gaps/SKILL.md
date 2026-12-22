@@ -23,5 +23,8 @@ No argument, GitHub: `gh api --paginate 'repos/{owner}/{repo}/issues?state=open&
 5. Flag a standard (e.g. WCAG) only if listed in `standards` and tied to a listed design.
 6. Gaps only, as questions or missing items. Never invent rules or values; never write criteria or design fixes.
 7. A list: one block per story, headed by its ID, in input order.
-8. No gaps: output "No gaps found." Nothing else.
+8. No gaps: output "No gaps found." and the `Next:` line. Nothing else.
 9. No preamble, recap or praise. Stop.
+
+End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it. A reply with a `Not done:` line has no other `Next:` line:
+`Next: settle any gaps and add the answers with /ba-criteria, then /design-handoff <ID>`

@@ -16,6 +16,7 @@ model: haiku
 effort: low
 ---
 Read TEAM.md, else ask once. Output the criteria. Stop.
+`Next: check them, then /ba-gaps <ID>`
 S
 }
 
@@ -141,6 +142,7 @@ model: haiku
 effort: low
 ---
 Never use subagents. One output, then stop.
+`Next: x`
 S
 check "negated mention of subagents passes" 0
 
@@ -175,6 +177,7 @@ model: haiku
 effort: low
 ---
 Run `gh api 'repos/{owner}/{repo}/issues'`.
+`Next: x`
 S
 check "gh api REST passes" 0
 
@@ -215,5 +218,21 @@ check "base with no plugin (first release) passes" 0
 adr() { mkdir -p "$T/docs/decisions"; echo "# $1" > "$T/docs/decisions/$1.md"; }
 new; adr 0001-a; adr 0002-b; adr TEMPLATE; check "distinct ADR numbers pass" 0
 new; adr 0020-a; adr 0020-b; check "duplicate ADR number fails, names both" 1 "0020-a.md" "0020-b.md"
+
+# --- every skill ends with a Next: line (#79) ---
+next_case() { new; skill x <<S
+---
+description: One line.
+disable-model-invocation: true
+model: haiku
+effort: low
+---
+$1
+S
+}
+next_case 'Output the criteria. Stop.'; check "no Next: line fails" 1 "x/SKILL.md" "Next:"
+next_case 'Over 15: one line, `Not done: <IDs>. Next: /x <IDs>`.'; check "only the Not done line's Next: fails" 1 "Next:"
+next_case 'Next: run it.'; check "plain Next: line passes" 0
+next_case '`Next: run it.`'; check "backticked Next: line passes" 0
 
 echo; echo "$PASS passed, $FAIL failed"; [ $FAIL -eq 0 ]

@@ -18,6 +18,8 @@ BANNED = {
 }
 # GraphQL-backed gh commands fail in app sessions (#64). Matched anywhere, negated or not.
 GRAPHQL = re.compile(r"\bgh\s+(issue|pr|api\s+graphql)\b")
+# Each skill ends its reply with a next step (#79); a mid-line `Next:` does not count.
+NEXT = re.compile(r"^\s*`?Next: \S")
 BLOCK = {">", "|", ">-", "|-", ">+", "|+"}
 
 
@@ -72,6 +74,8 @@ def lint_skill(path, rel):
         errs.append("description must be one line")
     if "hooks" in k:
         errs.append("hook not allowed: hooks key in frontmatter")
+    if not any(NEXT.match(ln) for ln in body):
+        errs.append("a line starting `Next:` required")
     for name in sorted(banned_hits(body)):
         errs.append(f"{name} instruction not allowed")
     for cmd in sorted({" ".join(m.group(0).split()) for m in GRAPHQL.finditer(path.read_text(encoding="utf-8"))}):

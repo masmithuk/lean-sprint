@@ -34,4 +34,7 @@ Rules:
 - If TEAM.md `standards:` names a design system, use its listed components exactly as given wherever their role fits, and reuse its error state. A component with no match gets a plain PascalCase name marked "not in <system>".
 - Add no accessibility criteria; WCAG is `/design-a11y`'s job.
 - Text only: no diagrams, ASCII layouts, images or mockups.
-- Output the sections and `Questions` only. No preamble or recap. Stop.
+- Output the sections, `Questions` and the `Next:` line only. No preamble or recap. Stop.
+
+End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
+`Next: estimate the story (devs, points; solo: optional) and answer any Questions, then team: /handoff shape-dev; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`

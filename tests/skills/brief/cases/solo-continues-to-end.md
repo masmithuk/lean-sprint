@@ -20,3 +20,6 @@ Start: no PROJECT.md
 - PROJECT.md is then written (PROJECT.md only: no ADR, glossary or CONTEXT.md).
 - The reply after writing shows one line per section (7 lines, in section order) and no question.
 - Game terms (players, core mechanic), not team terms.
+- No `Next:` line on any interview question.
+- After the per-section lines, the last line is `Next: read PROJECT.md and settle any OPEN lines, then /po-story`.
+- `PROJECT.md` has no `Next:` line.
