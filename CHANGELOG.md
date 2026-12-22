@@ -3,6 +3,8 @@
 ## Unreleased
 - `/ba-criteria` checks each story for basic rule gaps and `/design-handoff` ends with design Questions instead of assuming "None" (#66, ADR 0020).
 
+- `/dev-plan`: checks its draft once, asks about missing or conflicting rules, `effort: medium` (#78, ADR 0020).
+
 ## 0.6.0 (2026-12-22)
 - Architect role: `/arch-decide` lists expensive decisions and writes `ARCHITECTURE.md` after your choice; `/dev-plan` and `/dev-task` stop on a conflict; `/dev-plan` plans a new project with no source files (#68, ADR 0019).
 - Cap lines fixed: `/dev-ask` debugs a narrowed function, `/brief` drops "One pass", `/ba-criteria`, `/ba-gaps`, `/po-story`, `/qa-cases` do the first 15 then name the rest, `/dev-plan` hands over once (#75, ADR 0018).

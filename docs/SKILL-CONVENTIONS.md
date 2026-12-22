@@ -16,7 +16,7 @@
 | Skill type | model | effort |
 |---|---|---|
 | Text in/out (PO, BA, PM, design, QA incl. `/qa-selectors`, `/handoff`, `/dev-pr`) | `haiku` | `low` |
-| Code reasoning (`/arch-decide`, `/dev-task`, `/dev-ask`, `/dev-tests`, `/qa-script`, `/qa-flaky`) | `sonnet` | `medium` |
+| Code reasoning (`/arch-decide`, `/dev-plan`, `/dev-task`, `/dev-ask`, `/dev-tests`, `/qa-script`, `/qa-flaky`) | `sonnet` | `medium` |
 | Escalate | user runs `/model` themselves | |
 
 - Eval cases written first (testing.md).
