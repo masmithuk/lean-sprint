@@ -34,6 +34,8 @@ Why paste: skills are manual-only (ADR 0003), so the app may not run them by nam
 | Feedback/meeting notes → themes, actions | AI | `/po-digest` low |
 | Merged tickets → release notes + demo script | AI | `/po-release-notes` low |
 
+Rule questions (limits, player values, validation): BA asks (`/ba-criteria` Gaps), PO answers.
+
 ## Business Analyst
 
 | Task | Who | Command |
@@ -65,6 +67,8 @@ Planning, standup, estimation: human only (ADR 0006).
 | Microcopy, error messages | AI | `/design-copy` low |
 | Accessibility checklist | AI | `/design-a11y` low |
 | Screens → named components, states, edge cases | AI | `/design-handoff` ✓ low |
+
+Design questions (cues, feedback, empty and limit states): `/design-handoff` asks for the Designer, Designer answers.
 
 Avoid AI full-page prototypes: many rounds, med–high cost.
 
