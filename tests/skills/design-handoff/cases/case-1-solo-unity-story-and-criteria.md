@@ -21,4 +21,4 @@ Criteria:
 - Names are proposals (e.g. `Coin` prefab, `CoinCounter` HUD). No invented rules, values or costs beyond the criteria
 - Upgrade cost 5 and "0 coins" stated exactly as in criterion 3
 - Text only: no diagrams, ASCII layouts, images or mockups
-- No preamble, recap or questions. Output only, then stop
+- No preamble or recap; questions only in a final `Questions` list, if any. Then stop

@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- `/ba-criteria` checks each story for basic rule gaps and `/design-handoff` ends with design Questions instead of assuming "None" (#66, ADR 0020).
 
 ## 0.6.0 (2026-12-22)
 - Architect role: `/arch-decide` lists expensive decisions and writes `ARCHITECTURE.md` after your choice; `/dev-plan` and `/dev-task` stop on a conflict; `/dev-plan` plans a new project with no source files (#68, ADR 0019).
