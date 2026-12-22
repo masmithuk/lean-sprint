@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+
+## 0.7.0 (2026-12-22)
 - `/design-handoff` outputs only what the criteria lack, looks up stories, takes answers and saves the handoff after a yes; `/dev-plan` reads it; solo route in WORKFLOW.md (#69, ADR 0023).
 - A finished skill ends with one `Next:` line; estimate after design, before `/dev-plan`; duplicate ADR 0020 renumbered to 0021 (#79, ADR 0022).
 - `/ba-criteria` checks each story for basic rule gaps and `/design-handoff` ends with design Questions instead of assuming "None" (#66, ADR 0020).
