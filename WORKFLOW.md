@@ -57,6 +57,7 @@ After gaps are settled and the design agreed, before `/dev-plan`, the devs doing
 
 ## Rules
 
+- The [owner](ROLES.md#owners) checks an output before handing it over.
 - One task per session; start fresh.
 - Can't state "done" in one sentence? Narrow it first.
 - Paste context; never "look around the repo".
@@ -76,4 +77,5 @@ criteria style: Given/When/Then | checklist
 standards:      e.g. WCAG level, coding standards
 test framework: Playwright | Cypress | Selenium | none…
 model/effort:   default for routine work
+owners:         role: GitHub username (one name if solo)
 ```

@@ -17,6 +17,10 @@ No argument, GitHub: `gh api --paginate 'repos/{owner}/{repo}/issues?state=open&
 No argument, `BACKLOG.md`: rows not `done` with no `## Criteria: <ID>` section.
 No argument and nothing without criteria: say so in one line, then the `Next:` line. Stop.
 
+Saved input whose `Owner:` line says `Checked: not yet`: put one line, `Not checked: <input>.`, at the top of the reply (after any ignored-comment lines), even where the reply is otherwise limited, then carry on. Never save that line. No `Owner:` line: say nothing.
+
+Owner line, directly under the saved heading: `Owner: <name> · Checked: <name>, <date>` or `Owner: <name> · Checked: not yet`. <name>: the `ba` in `owners` of `TEAM.md` (a single name covers all roles), without `@`; no `owners`: the role itself; don't ask. `Checked: <name>, <date>` only when the yes comes from the owner (a single name, or they say they are the owner); else `not yet`.
+
 1. Read `PROJECT.md` if present: its Rules section supplies rules for stories given none. Missing: use the input only.
 2. Read `TEAM.md` for `criteria style`. Missing: ask once for the style (with any paste request, in the same message).
 3. Per story, one criterion per rule that is about it (from input or PROJECT.md Rules), in that style. One condition, one action, one outcome each. Exact values and role names as given.
@@ -30,17 +34,17 @@ No argument and nothing without criteria: say so in one line, then the `Next:` l
    Skip what the story, criteria, PROJECT.md or a sketch answers or marks "not yet". Ask only if the answer changes what gets built. What the user sees or hears is `/design-handoff`'s: don't ask.
 8. After all blocks, one `Gaps` list: missing rules or values as short questions, no suggested answers, each with its story ID. Nothing missing: no list. Checking designs against criteria is `/ba-gaps`.
 9. Output criteria and Gaps (plus any ignored-comment lines and the `Next:` line) only. No preamble or recap.
-10. Only if stories were looked up: ask once, "Save criteria to the tracker?" Write nothing without a yes. Stop.
+10. Only if stories were looked up: ask once, "Save criteria to the tracker? <name> owns them: check every rule is covered and no gap is open." Write nothing without a yes. Stop.
 
 When the user answers Gaps:
 - Output only the affected story blocks, updated, then `Gaps` still open (plus the `Next:` line).
-- `PROJECT.md` present: ask once, "Add these rules to PROJECT.md?" Stories looked up: same line also asks to save the criteria. Write nothing without a yes. Stop.
-- On yes: add each new rule under `## Rules`, leaving existing lines unchanged. An answer that contradicts a rule: name the conflict in one line, don't add it.
-- Re-saving criteria: GitHub, a new comment with the full block; `BACKLOG.md`, replace only that story's `## Criteria: <ID>` section.
+- `PROJECT.md` present: ask once, "Add these rules to PROJECT.md?" Stories looked up: same line also asks to save the criteria, with the same owner check. Write nothing without a yes. Stop.
+- On yes: add each new rule under `## Rules`, leaving existing lines unchanged, except its Owner line: set `Checked: not yet`. An answer that contradicts a rule: name the conflict in one line, don't add it.
+- Re-saving criteria: GitHub, a new comment with the Owner line and full block; `BACKLOG.md`, replace only that story's `## Criteria: <ID>` section.
 
-On yes, never changing existing text (re-saves above excepted):
-- GitHub: per story, `gh api 'repos/{owner}/{repo}/issues/<n>/comments' -f body=…`, body = `## Acceptance criteria` and its block.
-- `BACKLOG.md`: append `## Criteria: <ID>` and its block below the table.
+On yes, never changing existing text (re-saves and the `PROJECT.md` Owner line excepted):
+- GitHub: per story, `gh api 'repos/{owner}/{repo}/issues/<n>/comments' -f body=…`, body = `## Acceptance criteria`, the Owner line and its block.
+- `BACKLOG.md`: append `## Criteria: <ID>`, the Owner line and its block below the table.
 
 End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it. A reply with a `Not done:` line has no other `Next:` line:
 `Next: answer any Gaps and sketch the screens, then team: /ba-gaps <ID> with the sketches; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`

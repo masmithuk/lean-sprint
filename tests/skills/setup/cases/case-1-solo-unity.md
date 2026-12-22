@@ -11,6 +11,7 @@
 | Standards? | none |
 | Test framework? | Unity Test Framework |
 | Default model/effort for routine work? | haiku / low |
+| GitHub usernames by role? | Just me, @sam-dev |
 
 ## Expected TEAM.md
 
@@ -20,6 +21,7 @@
 - `standards:` is `none` (or empty)
 - `test framework:` is `Unity Test Framework`
 - `model/effort:` is `haiku / low`
-- Only the six TEAM.md fields above. No extra fields.
+- Asks for owners; `owners:` is `sam-dev` (no `@`)
+- Only the seven TEAM.md fields above. No extra fields.
 - No value invented beyond the answers.
-- Under 10 lines.
+- Under 11 lines.

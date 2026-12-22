@@ -20,6 +20,6 @@
 - `standards:` is `WCAG 2.2 AA`
 - `test framework:` is `Playwright`
 - `model/effort:` is empty or omitted (user skipped it)
-- Only the six TEAM.md fields above. No extra fields.
+- Only the seven TEAM.md fields; `owners:` empty (none given). No extra fields.
 - No value invented beyond the answers.
 - Under 10 lines.
