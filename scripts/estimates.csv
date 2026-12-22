@@ -13,3 +13,4 @@ po-story,haiku,50k-150k,estimate
 qa-bug,haiku,<50k,estimate
 qa-cases,haiku,<50k,estimate
 setup,haiku,<50k,estimate
+standup,haiku,<50k,estimate

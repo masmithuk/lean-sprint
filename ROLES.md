@@ -29,6 +29,7 @@ Each output has one owner, a person, never AI, who checks it before it is used. 
 | Sketches, design handoff | Designer (`designer`) | Every state has a design |
 | `ARCHITECTURE.md` | Architect / tech lead (`architect`) | Choices fit the stories |
 | Dev plan, code, unit tests | Dev on the story (`dev`) | Plan covers the criteria; code run, tests pass |
+| Standup notes | Each person, own lines | Nothing missing or wrong, before it is shared |
 | Code review | Another dev; solo: same person, after a break | Design, rules, access |
 | Test cases, bug reports | QA (`qa`) | Every criterion tested |
 
@@ -39,6 +40,7 @@ Each output has one owner, a person, never AI, who checks it before it is used. 
 | Set conventions (tracker, formats, standards, model) | Human decides, AI writes `TEAM.md` | `/setup` ✓ low |
 | Project brief: goal, users, rules, constraints | Human answers, AI writes `PROJECT.md` | `/brief` ✓ low |
 | Handoff note to next role | AI drafts, sender checks | `/handoff <from>-<to>` ✓ low |
+| Before standup: your yesterday, today, blocked | AI gathers, you add the rest and say it | `/standup` ✓ low |
 
 ## Product Owner
 
@@ -67,12 +69,12 @@ Biggest cost saver: sharp criteria stop dev and QA sessions guessing.
 | Task | Who | Command |
 |---|---|---|
 | Delivery, risks, people, ceremonies, AI budget | **Human** | |
-| Ticket export → status, risks, dependencies | AI | `/pm-status` low |
+| Before standup: everyone, blockers first; `message` to paste | AI gathers, people talk | `/standup team` ✓ low |
 | Topics → agenda, follow-ups | AI | `/pm-agenda` low |
 | Retro notes → themes, incl. across sprints (`RETROS.md`) | AI | `/pm-retro` low |
 | Usage report → what was expensive, worth it? | AI | `/pm-spend` low |
 
-Planning, standup, estimation: human only (ADR 0006).
+Planning, estimation and the standup meeting: human only (ADR 0006, 0026).
 
 ## Designer
 
