@@ -20,9 +20,9 @@ Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, 
 |---|---|---|
 | Everyone | `/setup` | Your answers → `TEAM.md` (tracker, formats, test framework). Run once per project |
 | Everyone | `/brief` | Your answers (one question at a time) → `PROJECT.md`: goal, users, features, rules, constraints, out of scope |
-| PO | `/po-story` | `PROJECT.md` → stories with rules, size S/M/L, suggested priority + reason. `tracker: none` → `BACKLOG.md` (with empty points, status, sprint for you); else paste into your tracker |
+| PO | `/po-story` | `PROJECT.md` → stories with rules, size S/M/L, suggested priority + reason. `tracker: none` → `BACKLOG.md` (with empty points, status, sprint for you); GitHub → issues after your yes; else paste into your tracker |
 | Everyone | `/handoff` | Work item → handoff note (`shape-dev`, `dev-qa`, `qa-dev`) |
-| BA | `/ba-criteria` | Story → acceptance criteria |
+| BA | `/ba-criteria` | All open stories, some IDs, or pasted text → acceptance criteria + gaps list; saved only after your yes |
 | BA | `/ba-gaps` | Story, criteria, designs → missing rules and edge cases |
 | Designer | `/design-handoff` | Story + criteria (or story ID) → named components, states, feedback. Text only; you sketch |
 | Dev | `/dev-plan` | Story + criteria + design handoff + files you paste → ordered tasks (one file, one function), ready for `/dev-task`. You confirm; it never explores the repo |
@@ -52,7 +52,7 @@ Claude app (non-technical roles): open a skill's `plugin/skills/<name>/SKILL.md`
 
 One small feature, one fresh session per step:
 
-1. **Shape:** write one story. `/ba-criteria`, then `/ba-gaps`, then `/handoff shape-dev`.
+1. **Shape:** `/po-story`, then `/ba-criteria` (all open stories) or `/ba-criteria S1`. Answer its gaps, sketch, `/ba-gaps S1`, then `/handoff shape-dev`.
 2. **Skeleton (you):** create the file and empty method. You choose where it goes.
 3. **Build:** `/dev-task <file> "implement <method> per the criteria"`.
 4. **Run it (you):** play or run it. Error? Narrow it to the line, then `/dev-ask`.

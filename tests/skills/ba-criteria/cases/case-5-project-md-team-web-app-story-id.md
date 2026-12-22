@@ -16,4 +16,4 @@ Rules: none passed.
 - Given/When/Then, matching TEAM.md `criteria style`; one criterion per rule: 5 criteria
 - Roles named exactly (Admin, invitee); "7 days" stated exactly; error criteria say an error is shown, no wording invented
 - Cites WCAG 2.2 AA only if tied to a rule; no extra a11y criteria
-- Output labelled INV-3, or with no label. No preamble, recap or questions. Criteria only, then stop.
+- Output labelled INV-3, or with no label. No preamble, recap or questions. Criteria, then a Gaps list (ID + short question) only if a rule or value is missing; no save question (pasted). Stop.

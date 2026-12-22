@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- `/ba-criteria` does all open stories in one run with a Gaps list; it, `/ba-gaps` and `/dev-plan` read stories from GitHub or `BACKLOG.md`; `/ba-criteria` and `/po-story` write only after a yes (#62, ADR 0015).
 
 ## 0.4.0 (2026-12-21)
 - `/po-story`: `PROJECT.md` in, stories with rules out; `BACKLOG.md` (with points, status, sprint columns; points never filled) when `tracker: none` (#13, ADR 0013).

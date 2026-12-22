@@ -10,7 +10,7 @@ Cost rises left to right, so early stages must produce sharp inputs.
 
 `/brief` interviews the PO (or solo dev) one question at a time → `PROJECT.md`. Re-run to change one section. Unknowns stay marked `OPEN`.
 
-`/po-story` turns `PROJECT.md` features and rules into stories (rules attached, size, suggested priority + reason). `tracker: none` → `BACKLOG.md` (ADR 0013); else output to paste. The PO reorders; re-runs only append.
+`/po-story` turns `PROJECT.md` features and rules into stories (rules attached, size, suggested priority + reason). `tracker: none` → `BACKLOG.md` (ADR 0013); GitHub → issues after a yes (ADR 0015); else output to paste. The PO reorders; re-runs only append.
 
 ## Shape: BA and Designer together
 
@@ -19,7 +19,8 @@ One story, worked in parallel until both agree, then one package to dev.
 | BA | Designer |
 |---|---|
 | Rules, criteria, edge cases | Flows, screens, states |
-| `/ba-gaps` on the designs: missing states, rules with no screen | `/design-a11y`, `/design-copy` on the criteria |
+| `/ba-criteria`: all open stories in one run, gaps listed at the end; saves after a yes | |
+| `/ba-gaps` on the sketches: missing states, rules with no screen | `/design-a11y`, `/design-copy` on the criteria |
 
 Ready for dev = criteria and screens match: every rule has a state, every state has a criterion.
 

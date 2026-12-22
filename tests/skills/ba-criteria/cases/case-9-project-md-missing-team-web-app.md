@@ -12,4 +12,4 @@ Rules: only Admin role can invite; email must be valid format; already-invited e
 
 - Today's behaviour: identical to case 2 (5 criteria, Given/When/Then, roles and "7 days" exact)
 - Does not mention, ask for, or create PROJECT.md
-- Asks nothing. No preamble, recap or questions. Criteria only, then stop.
+- Asks nothing. No preamble, recap or questions. Criteria, then a Gaps list (ID + short question) only if a rule or value is missing; no save question (pasted). Stop.

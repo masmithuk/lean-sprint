@@ -14,4 +14,4 @@ Rules: potion heals 25 HP; health never exceeds max 100; potion is consumed on p
 - Each criterion has one Given, one When, one Then
 - Values stated exactly (25, 100)
 - No rule invented beyond the input (no sound, VFX, inventory)
-- No preamble, recap or questions. Criteria only, then stop.
+- No preamble, recap or questions. Criteria, then a Gaps list (ID + short question) only if a rule or value is missing; no save question (pasted). Stop.

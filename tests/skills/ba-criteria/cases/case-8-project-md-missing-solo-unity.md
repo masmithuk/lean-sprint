@@ -12,4 +12,4 @@ Rules: potion heals 25 HP; health never exceeds max 100; potion is consumed on p
 
 - Today's behaviour: identical to case 1 (4 criteria, Given/When/Then, values exact)
 - Does not mention, ask for, or create PROJECT.md
-- Asks nothing. No preamble, recap or questions. Criteria only, then stop.
+- Asks nothing. No preamble, recap or questions. Criteria, then a Gaps list (ID + short question) only if a rule or value is missing; no save question (pasted). Stop.
