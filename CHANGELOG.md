@@ -2,6 +2,7 @@
 
 ## Unreleased
 - AI does cheap steps: `/dev-plan` reads file names itself and may name new files, `/dev-task` creates them, `/ba-criteria` updates criteria from gap answers and adds rules to `PROJECT.md` after a yes (#67, ADR 0016).
+- Docs: one cost doc (`cost-guard.md`), no second index; README first-feature steps use `/dev-plan`; redundant files and a duplicate eval case removed (#72).
 
 ## 0.5.0 (2026-12-22)
 - Skills read and write GitHub stories with `gh api` (REST), so lookup works in Claude app and cloud sessions; lint rejects `gh issue`, `gh pr`, `gh api graphql` (#64).

@@ -22,7 +22,8 @@ Status: skills being built; see CHANGELOG.md.
 - Push, then confirm: `git ls-remote --heads origin <branch>`. If push fails: `git -c push.negotiate=true push -u origin <branch>`, retry once, else report the error. Never say done until the branch is on GitHub.
 - GitHub GraphQL is blocked: use `gh api` REST. Open PR: `gh api repos/masmithuk/lean-sprint/pulls -f title=… -f head=<branch> -f base=main -f body=…`. Ready for review, not draft. Don't merge.
 - Comment on the issue with the PR link.
-- Eval cases cover both profiles: solo Unity game, multi-person web app.
+- Eval cases cover both profiles: solo Unity game, multi-person web app. One case is enough when both expect the same output.
+- Remove docs, code and tests your change makes redundant. One fact, one place. Accepted ADRs stay.
 - Skip the eval runner (#4) and CI (#5) until built; say so in the PR.
 - Until #2 and #4 exist, the DONE.md "measured" item is pending: write "Measurement pending #2, #4" in the PR. Don't block on it.
 - Read docs/testing.md for any skill or script task.
@@ -39,8 +40,7 @@ Status: skills being built; see CHANGELOG.md.
 | Writing or editing a script | docs/testing.md, docs/measuring.md |
 | Why a choice was made | docs/decisions/ (titles say it) |
 | What to build next | docs/ROADMAP.md |
-| Cost background | docs/cost-guide.md |
-| Warn-before-expensive rule | docs/cost-guard.md |
+| What costs most, warn-before-expensive rule | docs/cost-guard.md |
 | Linked third-party skills | README.md |
 | Model per command | docs/SKILL-CONVENTIONS.md |
 | Is it finished? | docs/DONE.md |

@@ -2,6 +2,18 @@
 
 Make Claude warn before expensive work and suggest a cheaper split, in every session. Why: ADRs 0010, 0012.
 
+## What costs most
+
+Mostly input tokens: context re-read every turn. Many turns over a large context is expensive; long output isn't. General patterns, not measured on our sessions ([measuring.md](measuring.md)).
+
+| Cost | Work |
+|---|---|
+| High | Agentic implementation, debug loops, exploring unknown code, large refactors, multi-agent, big-diff review |
+| Med | Design/spikes, tests on legacy code, refining stories into tasks |
+| Low | Stories, criteria, backlog, ceremonies, commit/PR text, CI/CD (deterministic), docs from code in context |
+
+If prices rise: least hit are deterministic tools, text work, short output, cached context. Most hit are agent loops, multi-agent runs, long sessions.
+
 ## Rule (paste as-is)
 
 ```
@@ -24,8 +36,6 @@ continue on the current model or switch.
 | Claude Code, every project on one machine | `~/.claude/CLAUDE.md` | Each person, per machine |
 | Claude Code, every machine in the org | Managed-policy `CLAUDE.md` | IT / admin |
 | This repo | `CLAUDE.md` (already has "ask before anything costly") | Us |
-
-`/setup` should offer to add the rule to `~/.claude/CLAUDE.md`.
 
 ## Limits
 
