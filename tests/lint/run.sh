@@ -144,6 +144,40 @@ Never use subagents. One output, then stop.
 S
 check "negated mention of subagents passes" 0
 
+# --- GitHub access is `gh api` REST only (#64: GraphQL is blocked in app sessions) ---
+for cmd in "gh issue list" "gh issue view <n>" "gh pr create" "gh api graphql"; do
+  new; skill x <<S
+---
+description: One line.
+disable-model-invocation: true
+model: haiku
+effort: low
+---
+Run \`$cmd\`.
+S
+  check "'$cmd' fails" 1 "x/SKILL.md" "gh api REST only"
+done
+new; skill x <<'S'
+---
+description: One line.
+disable-model-invocation: true
+model: haiku
+effort: low
+---
+Never run `gh issue list`.
+S
+check "negated 'gh issue' still fails" 1 "gh api REST only"
+new; skill x <<'S'
+---
+description: One line.
+disable-model-invocation: true
+model: haiku
+effort: low
+---
+Run `gh api 'repos/{owner}/{repo}/issues'`.
+S
+check "gh api REST passes" 0
+
 # --- all problems reported, not just the first ---
 new; skill x <<'S'
 ---

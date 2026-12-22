@@ -18,10 +18,10 @@ Turn the features/mechanics and rules into several stories at once:
 
 Output by `tracker:` in TEAM.md (case-insensitive):
 - `none` or empty: write the table to `BACKLOG.md`.
-- GitHub: show ID, story, rules, size, suggested priority + reason, then ask once, "Create these as GitHub issues?" Only on yes: `gh issue create` per story, title `<ID>: <story>`, body = rules, size, priority + reason. No BACKLOG.md.
+- GitHub: show ID, story, rules, size, suggested priority + reason, then ask once, "Create these as GitHub issues?" Only on yes: `gh api 'repos/{owner}/{repo}/issues' -f title=… -f body=…` per story, title `<ID>: <story>`, body = rules, size, priority + reason. No BACKLOG.md.
 - Anything else, or `gh` has no access: show ID, story, rules, size, suggested priority + reason in the reply for pasting into that tracker (no points, status or sprint). No BACKLOG.md.
 
-Re-run with GitHub: read titles first (`gh issue list --state all --limit 200 --json title`); leave out stories already there and continue the IDs.
+Re-run with GitHub: read titles first (`gh api --paginate 'repos/{owner}/{repo}/issues?state=all&per_page=100' --jq '.[]|select(.pull_request|not)|.title'`); leave out stories already there and continue the IDs.
 
 Re-run with BACKLOG.md present: append to the table only stories not yet there, with new IDs. Existing rows (incl. Points, Status, Sprint) stay byte-identical and in order. No rewrite.
 
