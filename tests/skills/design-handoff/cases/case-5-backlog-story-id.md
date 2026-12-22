@@ -17,4 +17,5 @@ Criteria:
 - Coverage: both criteria mapped to a scene, object or state
 - Output labelled S1, or with no label
 - Text only: no diagrams, ASCII layouts, images or mockups
-- Asks nothing; no preamble, recap or questions. Output only, then stop
+- Asks only "Save the handoff to the tracker?", once, before the `Next:` line; writes nothing without a yes
+- No preamble, recap or `Questions`

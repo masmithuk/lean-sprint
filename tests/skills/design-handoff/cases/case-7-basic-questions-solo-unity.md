@@ -12,7 +12,7 @@ Criteria:
 
 ## Expected output
 
-- Four sections, then `Questions` last
+- Sections with something to name, then `Questions` last
 - Questions ask about an aiming cue and about firing feedback (sound, smoke or recoil)
 - Player feedback is never "None"; no invented feedback or aiming line in any section
 - No rule questions (launch power, 0 missiles limit): `/ba-criteria`'s
