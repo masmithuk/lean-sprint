@@ -16,6 +16,8 @@ BANNED = {
         r"|until (all |the |it |they )?(tests? )?(pass(es)?|green|done|fixed|clean))", re.I),
     "hook": re.compile(r"\b(hooks?|PreToolUse|PostToolUse|SessionStart)\b", re.I),
 }
+# GraphQL-backed gh commands fail in app sessions (#64). Matched anywhere, negated or not.
+GRAPHQL = re.compile(r"\bgh\s+(issue|pr|api\s+graphql)\b")
 BLOCK = {">", "|", ">-", "|-", ">+", "|+"}
 
 
@@ -72,6 +74,8 @@ def lint_skill(path, rel):
         errs.append("hook not allowed: hooks key in frontmatter")
     for name in sorted(banned_hits(body)):
         errs.append(f"{name} instruction not allowed")
+    for cmd in sorted({" ".join(m.group(0).split()) for m in GRAPHQL.finditer(path.read_text(encoding="utf-8"))}):
+        errs.append(f"`{cmd}` not allowed: use gh api REST only")
     return [f"{rel}: {e}" for e in errs]
 
 
