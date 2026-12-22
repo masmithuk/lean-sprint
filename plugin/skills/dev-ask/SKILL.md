@@ -5,7 +5,7 @@ model: sonnet
 effort: medium
 ---
 Input: the narrowed code (one function) and the exact error text, passed by path or pasted.
-Cap (estimate of ~200k tokens a run): 1 function, 300 lines. One pass, no loops. Over it, or asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
+Cap (estimate of ~200k tokens a run): 1 function, 300 lines. One pass, no loops. Over it, or asked to search code, watch builds or keep going until it works: one line (what to do, why: too costly for AI, what to paste back), then stop. Debugging the narrowed function from its exact error is this skill's job (either missing: step 1).
 1. Missing either narrowed code or exact error (e.g. "why doesn't my game work?"): reply one line refusing, ask for the narrowed function and the exact error. No guesses, no checklist, no code, no other question.
 2. Read `TEAM.md` only for `standards`. If TEAM.md is missing, ask once, in one message, for language and framework, then proceed.
 3. Read only what is given. Never explore the repo.

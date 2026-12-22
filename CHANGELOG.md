@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Cap lines fixed: `/dev-ask` debugs a narrowed function, `/brief` drops "One pass", `/ba-criteria`, `/ba-gaps`, `/po-story`, `/qa-cases` do the first 15 then name the rest, `/dev-plan` hands over once (#75, ADR 0018).
 - Starting cost estimates (estimates, not measured) in `scripts/estimates.csv`, `docs/costs.md` and `cost-guard.md`; every skill has an input cap and hands over in one line above it or for debug loops (#71, ADR 0017).
 - AI does cheap steps: `/dev-plan` reads file names itself and may name new files, `/dev-task` creates them, `/ba-criteria` updates criteria from gap answers and adds rules to `PROJECT.md` after a yes (#67, ADR 0016).
 - Docs: one cost doc (`cost-guard.md`), no second index; README first-feature steps use `/dev-plan`; redundant files and a duplicate eval case removed (#72).
