@@ -15,8 +15,8 @@ Once per project: `/brief`, `/po-story`, `/ba-criteria` (all open), sketch the w
 Then one story at a time:
 
 1. New branch for the story.
-2. `/dev-plan <ID>`; confirm or edit the list.
-3. Run each `/dev-task` line in order, one at a time, each in a fresh session. Check it compiles and commit before the next.
+2. `/dev-plan <ID>`; confirm or edit the list, then say yes to save it on the story.
+3. Run each `/dev-task` line in order, one at a time, each in a fresh session. Check it compiles, commit and tick it in the plan before the next.
 4. Do Unity editor steps by hand: create assets, attach scripts, set references.
 5. Play or run it. Errors: narrow, then `/dev-ask`.
 6. `/qa-cases`, then run the cases.

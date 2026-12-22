@@ -1,5 +1,5 @@
 ---
-description: When a story is ready to build: story (ID or pasted), criteria and design handoff (plus optional file list) in, ordered one-function tasks for /dev-task out.
+description: When a story is ready to build: story (ID or pasted), criteria and design handoff (plus optional file list) in, ordered one-function tasks for /dev-task out; saved only after a yes.
 disable-model-invocation: true
 model: sonnet
 effort: medium
@@ -58,5 +58,21 @@ Last line of the reply, outside any file or code block: the first without `Quest
 `Next: confirm or edit the list, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
 `Next: answer the Questions (or say "take your suggestions") and confirm the list, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
 
-On an answer: output the updated tasks in the same format, then only this line, naming the answers. Stop.
-`Next: add <answers> to the criteria with /ba-criteria, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
+On an answer or edit: output the updated tasks in the same format, then only one line. Rule or behaviour answers or edits: the line below, naming them. None: the first or second line above, by whether `Questions` remain. Stop.
+`Next: confirm or edit the list, add <answers> to the criteria with /ba-criteria, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
+
+When the dev confirms the list, output only what applies, then the `Next:` line below (the save question doesn't count as asking; never put that line in a file, comment or code block). Write nothing without a yes. Stop.
+- Story looked up: ask once, "Save the plan to the tracker? <name> owns it: check it covers the criteria."
+- Any other tracker (not GitHub, `none` or empty): the plan to paste, `## Dev plan`, the Owner line (`Checked: not yet`) and the plan.
+
+On yes, save the plan, never changing existing text (its own `BACKLOG.md` section excepted), then reply "Saved." and the `Next:` line below:
+- GitHub: `gh api 'repos/{owner}/{repo}/issues/<n>/comments' -f body=…`, body = `## Dev plan`, the Owner line and the plan (re-save: a new comment).
+- `BACKLOG.md`: append `## Plan: <ID>`, the Owner line and the plan below the table, or replace only that story's `## Plan: <ID>` section.
+
+`Next: run the /dev-task lines in order, one per fresh session; compile and commit after each, and tick it if the plan is saved`
+
+Plan (no `#` headings: they would split the saved section):
+- Per task, an unticked box holding the full command: ``- [ ] `/dev-task <file> "<Function>: <spec>"` (criteria n)``, with `(new file)` and the `files:` line as in the output. The dev ticks it after checking; never tick.
+- `Decisions`, only if any: `<decision>: <why> (<who>)`, from answered `Questions` and the dev's edits, for this story's build only. No why given: leave it out. <who>: their name, else `dev`, without `@`. A rule or behaviour belongs in the criteria (`/ba-criteria`), a choice that is expensive to change and affects many stories in `ARCHITECTURE.md` (`/arch-decide`): never list either.
+
+Owner line, directly under the saved heading: `Owner: <name> · Checked: <name>, <date>` or `Owner: <name> · Checked: not yet`. <name>: the `dev` in `owners` of `TEAM.md` (a single name covers all roles), without `@`; no `owners`: the role itself; don't ask. `Checked: <name>, <date>` only when the yes comes from the owner (a single name, or they say they are the owner); else `not yet`.

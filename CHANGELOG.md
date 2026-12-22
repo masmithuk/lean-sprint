@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- `/dev-plan` offers to save the confirmed plan on the story: tick-box tasks and build decisions (#81, ADR 0025).
 - Every output has a named owner: optional `owners` field in `TEAM.md`, an `Owner · Checked` line on saved outputs, one line on unchecked input (#80, ADR 0024).
 - Comment lookups trust only collaborators and name skipped authors; `/ba-criteria` and `/ba-gaps` `Next:` lines give team and solo routes; `/dev-plan` with no handoff asks about missing feedback (#88).
 
