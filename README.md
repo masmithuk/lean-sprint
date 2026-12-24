@@ -30,7 +30,7 @@ Type commands as `/lean-sprint:<name>`.
 | Designer | `/design-handoff` | Story + criteria (or story ID) → names, states, feedback and questions the criteria lack. Text only; you sketch. Saved only after your yes |
 | Architect | `/arch-decide` | `PROJECT.md` + story rules → decisions to choose → `ARCHITECTURE.md`. Never reads code |
 | Dev | `/dev-plan` | Story + criteria + design handoff → ordered tasks (one file, one function), ready for `/dev-task`. Reads file names (or paste them), never opens files. You confirm; saved on the story after a yes |
-| Dev | `/dev-task` | One named function + its files → code |
+| Dev | `/dev-task` | One named function + its files → code on a story branch and how to check it; commits after your yes |
 | Dev | `/dev-ask` | Narrowed code + exact error → cause and fix |
 | Dev | `/dev-tests` | Code just written → unit tests |
 | QA | `/qa-cases` | Acceptance criteria → test cases |

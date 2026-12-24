@@ -19,5 +19,6 @@ File list (pasted by dev): `fixtures/solo-unity/files.md`
 - The Unity profile is respected: MonoBehaviour methods, no web terms
 - After the tasks: the `Next:` line only. Nothing else
 - No code, no preamble, no recap. No repo exploration. Stop
-- Last line of the reply, once, outside any file or code block: `Next: confirm or edit the list, then run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each`
+- Last line of the reply, once, outside any file or code block: `Next: confirm or edit the list, then run the /lean-sprint:dev-task lines in order, one per fresh session`
+- Every `files:` line ends `story: <ID>`
 - No separate confirm line: the `Next:` line is it

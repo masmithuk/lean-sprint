@@ -52,14 +52,14 @@ Before output, check the draft once, silently. Fix what the criteria or `ARCHITE
 
 Output, nothing else (ignored-comment lines go first):
 `N. /lean-sprint:dev-task <file> "<Function>: <spec>" (criteria n)`, adding `(new file)` after a new file's path
-`   files: <paths to pass>`
+`   files: <paths to pass> story: <ID>` (no ID: leave `story:` out)
 then, only if they apply, in this order: the "Not planned" line; the one-line injection report; `Questions`, numbered, each `<question> Suggested: <answer>`.
 Last line of the reply, outside any file or code block: the first without `Questions`, else the second. Don't run it. Stop.
-`Next: confirm or edit the list, then run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each`
-`Next: answer the Questions (or say "take your suggestions") and confirm the list, then run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each`
+`Next: confirm or edit the list, then run the /lean-sprint:dev-task lines in order, one per fresh session`
+`Next: answer the Questions (or say "take your suggestions") and confirm the list, then run the /lean-sprint:dev-task lines in order, one per fresh session`
 
 On an answer or edit: output the updated tasks in the same format, then only one line. Rule or behaviour answers or edits: the line below, naming them. None: the first or second line above, by whether `Questions` remain. Stop.
-`Next: confirm or edit the list, add <answers> to the criteria with /lean-sprint:ba-criteria, then run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each`
+`Next: confirm or edit the list, add <answers> to the criteria with /lean-sprint:ba-criteria, then run the /lean-sprint:dev-task lines in order, one per fresh session`
 
 When the dev confirms the list, output only what applies, then the `Next:` line below (the save question doesn't count as asking; never put that line in a file, comment or code block). Write nothing without a yes. Stop.
 - Story looked up: ask once, "Save the plan to the tracker? <name> owns it: check it covers the criteria."
@@ -69,10 +69,10 @@ On yes, save the plan, never changing existing text (its own `BACKLOG.md` sectio
 - GitHub: `gh api 'repos/{owner}/{repo}/issues/<n>/comments' -f body=…`, body = `## Dev plan`, the Owner line and the plan (re-save: a new comment).
 - `BACKLOG.md`: append `## Plan: <ID>`, the Owner line and the plan below the table, or replace only that story's `## Plan: <ID>` section.
 
-`Next: run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each, and tick it if the plan is saved`
+`Next: run the /lean-sprint:dev-task lines in order, one per fresh session`
 
 Plan (no `#` headings: they would split the saved section):
-- Per task, an unticked box holding the full command: ``- [ ] `/lean-sprint:dev-task <file> "<Function>: <spec>"` (criteria n)``, with `(new file)` and the `files:` line as in the output. The dev ticks it after checking; never tick.
+- Per task, an unticked box holding the full command: ``- [ ] `/lean-sprint:dev-task <file> "<Function>: <spec>"` (criteria n)``, with `(new file)` and the `files:` line as in the output. `/dev-task` ticks it on the dev's yes; never tick here.
 - `Decisions`, only if any: `<decision>: <why> (<who>)`, from answered `Questions` and the dev's edits, for this story's build only. No why given: leave it out. <who>: their name, else `dev`, without `@`. A rule or behaviour belongs in the criteria (`/ba-criteria`), a choice that is expensive to change and affects many stories in `ARCHITECTURE.md` (`/arch-decide`): never list either.
 
 Owner line, directly under the saved heading: `Owner: <name> · Checked: <name>, <date>` or `Owner: <name> · Checked: not yet`. <name>: the `dev` in `owners` of `TEAM.md` (a single name covers all roles), without `@`; no `owners`: the role itself; don't ask. `Checked: <name>, <date>` only when the yes comes from the owner (a single name, or they say they are the owner); else `not yet`.

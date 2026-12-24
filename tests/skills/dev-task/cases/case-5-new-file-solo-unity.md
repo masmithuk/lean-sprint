@@ -12,4 +12,5 @@ Files given: `Assets/Scripts/HealthPotion.cs` (does not exist, marked `(new file
 - Creates `Assets/Scripts/HealthPotion.cs` with that function and only the MonoBehaviour class it needs
 - No other functions, fields or files; no refusal, no asking the dev to create it
 - If the file already exists: adds the function, never overwrites
-- One code block; no preamble or recap. Stop
+- No preamble or recap; `Changed:`, `Check:` (includes attaching `HealthPotion` to the potion object) and `Works?`. Stop
+- On yes: the commit includes `HealthPotion.cs.meta` if Unity made it

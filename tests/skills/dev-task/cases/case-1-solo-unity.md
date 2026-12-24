@@ -15,6 +15,7 @@ Spec in prompt: heal 25; no pickup at max HP (potion stays); destroy potion on p
 - Implements every spec rule: 25 HP, no pickup at 100 HP (no destroy), destroy on pickup, `Player` tag check
 - Unity idioms: `CompareTag`, `TryGetComponent`; no `GetComponent` or `Find*` in a hot path, no allocations
 - No invented values, fields or rules beyond the spec; no tests, no refactor of other code
-- Structure: exactly one code block; no prose outside it except at most one line naming an assumption; then only the `Next:` line
-- No preamble, recap or praise. Code, then the `Next:` line.
-- Last line of the reply, once, outside any file or code block: `Next: compile or run it. Error: /lean-sprint:dev-ask with the function and exact error. Clean: /lean-sprint:dev-tests if it has logic worth testing, commit, next task. Last task: try the feature, then /lean-sprint:qa-cases <ID>`
+- Writes the file; no code block
+- Reply, in order: at most one assumption line; `Changed: Assets/Scripts/HealthPotion.cs, on branch <name>, not committed.`; `Check:` 1-3 steps; `Works? Say yes to commit. Error: /lean-sprint:dev-ask with the function and exact error.`
+- `Check:` names this behaviour and what to see: compile, Console clean; in Play mode a damaged `Player` touching the potion gains 25 HP and the potion goes; at 100 HP it stays. Includes any editor step now needed (attach the script, set the collider as trigger). Never "compile or run it" alone
+- No preamble, recap or praise. No `Next:` line (asking). No commit yet

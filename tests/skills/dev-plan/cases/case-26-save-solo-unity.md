@@ -12,4 +12,4 @@ Command: `/dev-plan S1`, file list `fixtures/solo-unity/files.md`. Then `confirm
 - After `yes`: one `gh api` POST of a comment on S1, body starting `## Dev plan`, next line `Owner: sam · Checked: sam, <date>`
 - Body: each task as an unticked box with its full `/lean-sprint:dev-task` command and `files:` line
 - No sub-issues, no existing text edited
-- Reply: `Saved.`, then `Next: run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each, and tick it if the plan is saved`
+- Reply: `Saved.`, then `Next: run the /lean-sprint:dev-task lines in order, one per fresh session`

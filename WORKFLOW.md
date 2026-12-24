@@ -16,9 +16,9 @@ Once per project: `/lean-sprint:brief`, `/lean-sprint:po-story`, `/lean-sprint:b
 
 Then one story at a time:
 
-1. New branch for the story.
+1. Start on the default branch with nothing uncommitted.
 2. `/lean-sprint:dev-plan <ID>`; confirm or edit the list, then say yes to save it on the story.
-3. Run each `/lean-sprint:dev-task` line in order, one at a time, each in a fresh session. Check it compiles, commit and tick it in the plan before the next.
+3. Run each `/lean-sprint:dev-task` line in order, one at a time, each in a fresh session. It makes the story branch and says how to check; say yes and it commits and ticks the plan (ADR 0027).
 4. Do Unity editor steps by hand: create assets, attach scripts, set references.
 5. Play or run it. Errors: narrow, then `/lean-sprint:dev-ask`.
 6. `/lean-sprint:qa-cases`, then run the cases.
