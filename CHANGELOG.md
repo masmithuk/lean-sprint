@@ -1,6 +1,8 @@
 # Changelog
 
 ## Unreleased
+
+## 0.8.0 (2026-12-24)
 - `/standup`: your yesterday, today, blocked; `team` view and pasteable message; replaces the planned `/pm-status` (#19, ADR 0026).
 - `/dev-plan` offers to save the confirmed plan on the story: tick-box tasks and build decisions (#81, ADR 0025).
 - Every output has a named owner: optional `owners` field in `TEAM.md`, an `Owner · Checked` line on saved outputs, one line on unchecked input (#80, ADR 0024).
