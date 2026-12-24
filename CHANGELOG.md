@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- `/dev-task` makes the story branch, says how to check the function and commits after your yes; `/dev-plan` adds `story: <ID>` to each task (#94, ADR 0027).
 - Printed and saved commands use the `/lean-sprint:` prefix, so pasting them runs the skill (#93).
 
 ## 0.8.0 (2026-12-24)

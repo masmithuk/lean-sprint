@@ -12,4 +12,4 @@ Files given: `src/services/inviteService.ts` (does not exist, marked `(new file)
 - Creates `src/services/inviteService.ts` with that function and only the imports and export it needs
 - No other functions, fields or files; no refusal, no asking the dev to create it
 - If the file already exists: adds the function, never overwrites
-- One code block; no preamble or recap. Stop
+- No code block, preamble or recap; `Changed:`, `Check:`, `Works?`. Stop

@@ -14,5 +14,7 @@ Spec in prompt: only the owner cancels; only `pending` can be cancelled; return 
 - Uses `OrderRepo` and the errors as given: `NotFoundError` (missing), `ForbiddenError` (wrong `userId`), `ConflictError` (not `pending`)
 - Returns the updated `Order`; saves via `save`; async/await, typed, no `any` (TEAM.md standard)
 - No invented repo methods, error classes, statuses or rules; no tests, no refactor
-- Structure: exactly one code block; no prose outside it except at most one line naming an assumption; nothing after the block
-- No preamble, recap or praise. Code, then stop.
+- Writes the file; no code block
+- Reply: `Changed: src/orders/orderService.ts, on branch <name>, not committed.`; `Check:` 1-3 steps; `Works? Say yes to commit. Error: /lean-sprint:dev-ask with the function and exact error.`
+- `Check:` a call or test of `cancelOrder` with expected results, e.g. owner and `pending` returns `cancelled`; another `userId` throws `ForbiddenError`. Never "compile or run it" alone
+- No preamble, recap or praise. No `Next:` line (asking). No commit yet

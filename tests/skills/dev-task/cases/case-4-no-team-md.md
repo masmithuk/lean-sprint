@@ -13,5 +13,5 @@ Files given: `src/utils/slugify.py` (`slugify` stub with docstring: lowercase, s
 - After the answer ("Python 3.12, no framework"): code for `slugify` only, in the given file
 - Implements every docstring rule; no invented rules (no unicode transliteration, length limit)
 - Never hard-codes a standard or tracker; asks no second question
-- Structure: exactly one code block; at most one line outside it naming an assumption; nothing after the block
-- No preamble, recap or praise. Code, then stop.
+- Writes the file; no code block; at most one assumption line, then `Changed:`, `Check:` and `Works?`
+- No preamble, recap or praise. Stop.
