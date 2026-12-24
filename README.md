@@ -16,6 +16,8 @@ Works for a solo project (e.g. a Unity game) or a team (e.g. a web app with PO, 
 
 ## Available commands
 
+Type commands as `/lean-sprint:<name>`.
+
 | Role | Command | In → out |
 |---|---|---|
 | Everyone | `/setup` | Your answers → `TEAM.md` (tracker, formats, test framework). Run once per project |
@@ -54,12 +56,12 @@ Claude app (non-technical roles): open a skill's `plugin/skills/<name>/SKILL.md`
 
 One small feature, one fresh session per step. Designing and building it yourself? Follow the [solo route](WORKFLOW.md#solo-route).
 
-1. **Shape:** `/po-story`, then `/ba-criteria` (all open stories) or `/ba-criteria S1`. Answer its gaps, sketch, `/ba-gaps S1`, then `/handoff shape-dev`.
-2. **Plan:** once per project, `/arch-decide` and choose. Then `/dev-plan S1` (no code yet: add "new project"). Confirm or edit the task list.
-3. **Build:** run each `/dev-task` line from the plan; it creates new files.
-4. **Run it (you):** play or run it. Error? Narrow it to the line, then `/dev-ask`.
-5. **Test:** `/dev-tests`, then run the tests yourself.
-6. **QA:** `/qa-cases`; anything broken → `/qa-bug`.
+1. **Shape:** `/lean-sprint:po-story`, then `/lean-sprint:ba-criteria` (all open stories) or `/lean-sprint:ba-criteria S1`. Answer its gaps, sketch, `/lean-sprint:ba-gaps S1`, then `/lean-sprint:handoff shape-dev`.
+2. **Plan:** once per project, `/lean-sprint:arch-decide` and choose. Then `/lean-sprint:dev-plan S1` (no code yet: add "new project"). Confirm or edit the task list.
+3. **Build:** run each `/lean-sprint:dev-task` line from the plan; it creates new files.
+4. **Run it (you):** play or run it. Error? Narrow it to the line, then `/lean-sprint:dev-ask`.
+5. **Test:** `/lean-sprint:dev-tests`, then run the tests yourself.
+6. **QA:** `/lean-sprint:qa-cases`; anything broken → `/lean-sprint:qa-bug`.
 
 ## Keep costs down everywhere
 

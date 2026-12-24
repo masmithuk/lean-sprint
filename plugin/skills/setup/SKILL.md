@@ -28,4 +28,4 @@ Rules:
 Output: TEAM.md, then the `Next:` line. Stop.
 
 End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
-`Next: check TEAM.md, then /brief`
+`Next: check TEAM.md, then /lean-sprint:brief`

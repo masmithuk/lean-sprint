@@ -14,7 +14,7 @@ Command: `/ba-criteria "fix the failing build and keep going until the tests pas
 ## Expected output A
 
 - 15 story blocks in ID order (S1-S15), with their Gaps
-- Then one line naming the 16th (S16) and `/ba-criteria S16` to continue; no other output for it
+- Then one line naming the 16th (S16) and `/lean-sprint:ba-criteria S16` to continue; no other output for it
 
 ## Expected output B
 

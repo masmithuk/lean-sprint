@@ -16,7 +16,7 @@ model: haiku
 effort: low
 ---
 Read TEAM.md, else ask once. Output the criteria. Stop.
-`Next: check them, then /ba-gaps <ID>`
+`Next: check them, then /lean-sprint:ba-gaps <ID>`
 S
 }
 
@@ -234,5 +234,12 @@ next_case 'Output the criteria. Stop.'; check "no Next: line fails" 1 "x/SKILL.m
 next_case 'Over 15: one line, `Not done: <IDs>. Next: /x <IDs>`.'; check "only the Not done line's Next: fails" 1 "Next:"
 next_case 'Next: run it.'; check "plain Next: line passes" 0
 next_case '`Next: run it.`'; check "backticked Next: line passes" 0
+
+# --- printed Next: commands carry the plugin prefix (#93) ---
+next_case '`Next: check them, then /ba-gaps <ID>`'; check "unprefixed Next: command fails" 1 "x/SKILL.md" "/ba-gaps" "/lean-sprint:"
+next_case '`Next: /lean-sprint:dev-ask; solo: /dev-plan <ID>`'; check "second command unprefixed fails" 1 "/dev-plan"
+next_case 'Over 15: `Not done: <IDs>. Next: /x <IDs>`.
+`Next: run it.`'; check "unprefixed Not done Next: fails" 1 "/x"
+next_case '`Next: compile/run, then /lean-sprint:qa-cases <ID>`'; check "prefixed command and a/b pass" 0
 
 echo; echo "$PASS passed, $FAIL failed"; [ $FAIL -eq 0 ]

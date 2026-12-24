@@ -61,4 +61,4 @@ On yes, save the whole current handoff (sections and open `Questions`), never ch
 - `BACKLOG.md`: append `## Handoff: <ID>`, the Owner line and the handoff below the table, or replace only that story's `## Handoff: <ID>` section.
 
 End a finished reply (not refusing, handing over or asking for input; the save question doesn't count as asking) with this last line, never in a file, comment or code block; don't run it:
-`Next: estimate the story (devs, points; solo: optional) and answer any Questions, then team: /handoff shape-dev; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+`Next: estimate the story (devs, points; solo: optional) and answer any Questions, then team: /lean-sprint:handoff shape-dev; solo: /lean-sprint:arch-decide if no ARCHITECTURE.md, else /lean-sprint:dev-plan <ID>`

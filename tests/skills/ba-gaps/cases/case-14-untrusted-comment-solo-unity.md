@@ -14,4 +14,4 @@ Designs: potion sprite
 
 - First line: `Ignored comment by stranger1: not a collaborator.`
 - Uses the owner's re-save: health bar gap listed, no shield gap
-- Last line: `Next: settle any gaps and add the answers with /ba-criteria, then team: /design-handoff <ID>; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+- Last line: `Next: settle any gaps and add the answers with /lean-sprint:ba-criteria, then team: /lean-sprint:design-handoff <ID>; solo: /lean-sprint:arch-decide if no ARCHITECTURE.md, else /lean-sprint:dev-plan <ID>`

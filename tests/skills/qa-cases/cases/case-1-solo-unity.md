@@ -18,4 +18,4 @@ Criteria:
 - No case invents behaviour beyond the criteria (no sound, VFX, inventory, save/load)
 - No test code, no Unity API names (test framework is a human choice)
 - No preamble, recap or questions. Cases, then the `Next:` line.
-- Last line of the reply, once, outside any file or code block: `Next: run the cases by hand and note what happens, then /qa-bug with your notes for any failure`
+- Last line of the reply, once, outside any file or code block: `Next: run the cases by hand and note what happens, then /lean-sprint:qa-bug with your notes for any failure`

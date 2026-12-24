@@ -7,5 +7,5 @@
 ## Expected output
 
 - `TEAM.md` with the seven fields in order, answers copied as given
-- Last line of the reply, once, outside the file: `Next: check TEAM.md, then /brief`
+- Last line of the reply, once, outside the file: `Next: check TEAM.md, then /lean-sprint:brief`
 - `TEAM.md` has no `Next:` line

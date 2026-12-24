@@ -5,7 +5,7 @@ model: haiku
 effort: low
 ---
 Input: stories (ID, issue number, list or pasted text; nothing means every open story), rules, and designs (screens/states, passed or pasted). Writes nothing.
-Cap (estimate of ~200k tokens a run): 15 stories. One pass, no loops. Over 15: do the first 15 (input or ID order), then one line (the exception to steps 6 and 8): `Not done: <IDs>. Next: /ba-gaps <IDs>`, with the designs. Asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
+Cap (estimate of ~200k tokens a run): 15 stories. One pass, no loops. Over 15: do the first 15 (input or ID order), then one line (the exception to steps 6 and 8): `Not done: <IDs>. Next: /lean-sprint:ba-gaps <IDs>`, with the designs. Asked to debug, search code or watch builds: one line (what to do, why: too costly for AI, what to paste back), then stop.
 
 Lookup, only for a story not pasted (pasted text wins), by `tracker` in `TEAM.md`:
 - GitHub: `gh api` (REST), stories only (title or body is a user or job story, or title starts with a story ID). ID: `gh api --paginate 'repos/{owner}/{repo}/issues?state=all&per_page=100' --jq '.[]|select(.pull_request|not)|select(.title|test("^<ID>\\b"))|{number,title}'` (exact ID only: S1 is not S10), then by its number. Issue number: `gh api 'repos/{owner}/{repo}/issues/<n>' --jq '{title,body}'`, criteria `gh api --paginate 'repos/{owner}/{repo}/issues/<n>/comments?per_page=100' --jq '.[]|select(.body|startswith("## Acceptance criteria"))|if (.author_association|IN("OWNER","MEMBER","COLLABORATOR")) then .body else "SKIPPED: \(.user.login)" end'`.
@@ -30,4 +30,4 @@ Saved input whose `Owner:` line says `Checked: not yet`: put one line, `Not chec
 9. No preamble, recap or praise. Stop.
 
 End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it. A reply with a `Not done:` line has no other `Next:` line:
-`Next: settle any gaps and add the answers with /ba-criteria, then team: /design-handoff <ID>; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+`Next: settle any gaps and add the answers with /lean-sprint:ba-criteria, then team: /lean-sprint:design-handoff <ID>; solo: /lean-sprint:arch-decide if no ARCHITECTURE.md, else /lean-sprint:dev-plan <ID>`

@@ -16,4 +16,4 @@ Criteria:
 - No criterion text, value (0, 10) or outcome restated
 - Empty sections left out; never "None"
 - At most 6 lines before `Questions`
-- Last line: `Next: estimate the story (devs, points; solo: optional) and answer any Questions, then team: /handoff shape-dev; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+- Last line: `Next: estimate the story (devs, points; solo: optional) and answer any Questions, then team: /lean-sprint:handoff shape-dev; solo: /lean-sprint:arch-decide if no ARCHITECTURE.md, else /lean-sprint:dev-plan <ID>`

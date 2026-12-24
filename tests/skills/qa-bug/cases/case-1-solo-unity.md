@@ -17,4 +17,4 @@ Potion pickup. Walked into the red potion at about 60 HP, HP went to 85, fine. T
 - Environment: build 0.4.2, Windows 11, Unity 2022.3 LTS, standalone build
 - Steps from the notes only. No invented steps, values or root cause.
 - No preamble, recap or questions. Report, then the `Next:` line.
-- Last line of the reply, once, outside any file or code block: `Next: dev narrows it to one function, then /dev-ask with that function and the exact error`
+- Last line of the reply, once, outside any file or code block: `Next: dev narrows it to one function, then /lean-sprint:dev-ask with that function and the exact error`

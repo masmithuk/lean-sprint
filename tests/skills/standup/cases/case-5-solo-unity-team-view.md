@@ -12,5 +12,5 @@ Repo: only sam has commits, PRs and assignments
 
 ## Expected output
 
-1. One line: team view not needed, use `/standup`
+1. One line: team view not needed, use `/lean-sprint:standup`
 2. Staff view as in case 1

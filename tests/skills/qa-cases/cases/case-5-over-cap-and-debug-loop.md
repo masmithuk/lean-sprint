@@ -14,7 +14,7 @@ Command: `/qa-cases "fix the failing build and keep going until the tests pass"`
 ## Expected output A
 
 - Test cases for the first 15 stories
-- Then one line naming the 16th (S16) and `/qa-cases <S16 criteria>` to continue; no other output for it
+- Then one line naming the 16th (S16) and `/lean-sprint:qa-cases <S16 criteria>` to continue; no other output for it
 
 ## Expected output B
 

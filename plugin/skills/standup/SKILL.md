@@ -36,10 +36,10 @@ Meaning (ignore AI and bot authors, e.g. `claude` or `…[bot]`; list one piece 
 Your view: headings `Yesterday` (Monday: `Since Friday`), `Today`, `Blocked`; at most 3 short bullets each, newest first, sayable in under a minute.
 
 `team`:
-- People (not just the rows asked for) is one person: reply `Team view not needed: one person. Use /standup.` and stop.
+- People (not just the rows asked for) is one person: reply `Team view not needed: one person. Use /lean-sprint:standup.` and stop.
 - Table `Person | Done | Doing | Blocked (reason, since, unblock)`, blocked people first, then alphabetical. Mark `no movement since <date>` in Doing.
 - Under it: `No owner: <IDs>` (open stories with no assignee; `BACKLOG.md`: leave out; over 10: the 10 newest updated, then `and more`), then `Raise:` at most 3: blockers, then no movement, then no owner.
-- Over 15 people: first 15 in table order, then the last line `Not done: <names>. Next: /standup team <names>` (`team message`: `/standup team message <names>`).
+- Over 15 people: first 15 in table order, then the last line `Not done: <names>. Next: /lean-sprint:standup team <names>` (`team message`: `/lean-sprint:standup team message <names>`).
 
 `team message`: one code block, per person `Yesterday` (Monday: `Since Friday`), `Today`, `Blocked`, at most 3 items each; same people, order and cap as `team`; no `No owner` or `Raise`. Outside the block: only ignored-comment, injection and data-flag lines, and the last line.
 
@@ -47,8 +47,8 @@ No preamble, recap or praise.
 
 End a finished reply (not asking, refusing or handing over) with one last line, never in a code block; don't run it. A `Not done:` line replaces it.
 Your view:
-`Next: add anything missing (meetings, helping others, research) and say it at standup, then /standup tomorrow`
+`Next: add anything missing (meetings, helping others, research) and say it at standup, then /lean-sprint:standup tomorrow`
 `team`:
-`Next: raise these at standup, then /standup team message to share it`
+`Next: raise these at standup, then /lean-sprint:standup team message to share it`
 `team message`:
-`Next: have each person check their lines before you send it, then /standup team tomorrow`
+`Next: have each person check their lines before you send it, then /lean-sprint:standup team tomorrow`

@@ -28,4 +28,4 @@ Stories: pasted text wins. Else by `tracker` in `TEAM.md`:
 5. Only after the user has seen the table and chosen, write `ARCHITECTURE.md`: `# Architecture`, the Owner line, then one line per decision, `- <decision>: <choice>`, including those already decided. Source folders as `- Folders:` with paths. Unchosen or unsure: `OPEN`, adding what to prototype or measure. Existing file: change only the affected lines and the Owner line (add it if missing). Invent nothing. Show what was written, then the `Next:` line, and stop.
 
 End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
-`Next: commit ARCHITECTURE.md (for OPEN lines: prototype, then re-run /arch-decide with the result), then /dev-plan <ID>`
+`Next: commit ARCHITECTURE.md (for OPEN lines: prototype, then re-run /lean-sprint:arch-decide with the result), then /lean-sprint:dev-plan <ID>`

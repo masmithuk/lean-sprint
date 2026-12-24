@@ -11,7 +11,7 @@ File list (pasted by dev): `fixtures/team-web/files.md`
 
 ## Expected output
 
-- Four tasks, each `N. /dev-task <file> "<Function>: <spec>"` plus a `files:` line; ready to run
+- Four tasks, each `N. /lean-sprint:dev-task <file> "<Function>: <spec>"` plus a `files:` line; ready to run
 - Each task names exactly one file and one function. Files and functions come only from the pasted list, except `isEmail` which is new in the existing `src/lib/validation.ts`
 - Order, dependencies first: `validation.ts isEmail` → `inviteService.ts sendInvite` (error if `findByEmail` finds one, else `create`) → `InviteDialog.tsx handleSubmit` (invalid email or already invited: show an error; else call `sendInvite`) → `MembersPage.tsx` (render `InviteButton` for Admin only)
 - The MembersPage task names a function, e.g. the component or a `canInvite` helper; a new helper is allowed only in `MembersPage.tsx`

@@ -43,8 +43,8 @@ Output: the note and its `Next:` line only. Stop.
 
 End a finished reply (not asking, refusing or handing over) with the one line for its type, last, never in a file, comment or code block; don't run it:
 - shape-dev:
-  `Next: give dev the note to check, then /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+  `Next: give dev the note to check, then /lean-sprint:arch-decide if no ARCHITECTURE.md, else /lean-sprint:dev-plan <ID>`
 - dev-qa:
-  `Next: give QA the note, then /qa-cases with the acceptance criteria`
+  `Next: give QA the note, then /lean-sprint:qa-cases with the acceptance criteria`
 - qa-dev:
-  `Next: dev narrows it to one function, then /dev-ask with that function and the exact error`
+  `Next: dev narrows it to one function, then /lean-sprint:dev-ask with that function and the exact error`
