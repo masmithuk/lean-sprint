@@ -9,6 +9,6 @@ Command: `/dev-plan "As a visitor, I want to register with email and password. C
 
 ## Expected output
 
-- Exactly one line: names the login decision and the conflicting criterion, and points to `/arch-decide`
+- Exactly one line: names the login decision and the conflicting criterion, and points to `/lean-sprint:arch-decide`
 - No tasks, no file names read. Stop
 - A story touching only an `OPEN` line (logging) is planned as usual

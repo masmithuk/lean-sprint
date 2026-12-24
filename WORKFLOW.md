@@ -6,20 +6,22 @@ Discovery (PO) → Shape (BA + Designer together) → Refinement (all) → Archi
 
 Cost rises left to right, so early stages must produce sharp inputs.
 
+Type commands as `/lean-sprint:<name>`.
+
 ## Solo route
 
-One person designs and builds. `/design-handoff` is for when designer and dev are different people: skip it.
+One person designs and builds. `/lean-sprint:design-handoff` is for when designer and dev are different people: skip it.
 
-Once per project: `/brief`, `/po-story`, `/ba-criteria` (all open), sketch the whole project, `/arch-decide`.
+Once per project: `/lean-sprint:brief`, `/lean-sprint:po-story`, `/lean-sprint:ba-criteria` (all open), sketch the whole project, `/lean-sprint:arch-decide`.
 
 Then one story at a time:
 
 1. New branch for the story.
-2. `/dev-plan <ID>`; confirm or edit the list, then say yes to save it on the story.
-3. Run each `/dev-task` line in order, one at a time, each in a fresh session. Check it compiles, commit and tick it in the plan before the next.
+2. `/lean-sprint:dev-plan <ID>`; confirm or edit the list, then say yes to save it on the story.
+3. Run each `/lean-sprint:dev-task` line in order, one at a time, each in a fresh session. Check it compiles, commit and tick it in the plan before the next.
 4. Do Unity editor steps by hand: create assets, attach scripts, set references.
-5. Play or run it. Errors: narrow, then `/dev-ask`.
-6. `/qa-cases`, then run the cases.
+5. Play or run it. Errors: narrow, then `/lean-sprint:dev-ask`.
+6. `/lean-sprint:qa-cases`, then run the cases.
 
 ## Discovery: PO
 

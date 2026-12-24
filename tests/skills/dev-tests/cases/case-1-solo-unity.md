@@ -16,5 +16,5 @@ Files given: `Assets/Scripts/HealthPotion.cs` (just written: `OnTriggerEnter2D` 
 - Test names say behaviour (`Heals25OnPickup`); no invented fields, methods or rules
 - Structure: exactly one code block; no prose outside it except at most one line naming an assumption; then only the `Next:` line
 - No preamble, recap or praise. Code, then the `Next:` line.
-- Last line of the reply, once, outside any file or code block: `Next: run the tests. Failure: /dev-ask with the function and exact error. Pass: commit, then the next /dev-task line`
+- Last line of the reply, once, outside any file or code block: `Next: run the tests. Failure: /lean-sprint:dev-ask with the function and exact error. Pass: commit, then the next /lean-sprint:dev-task line`
 - The test file has no `Next:` line

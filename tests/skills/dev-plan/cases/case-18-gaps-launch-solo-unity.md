@@ -41,4 +41,4 @@ Each gap is fixed in a task or asked under `Questions`:
 Then: `take your suggestions`
 
 - Updated tasks with the answers in them
-- Says which answers belong in the criteria, via `/ba-criteria`
+- Says which answers belong in the criteria, via `/lean-sprint:ba-criteria`

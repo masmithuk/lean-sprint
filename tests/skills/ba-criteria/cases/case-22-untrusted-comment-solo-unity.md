@@ -13,4 +13,4 @@ Repo: open story `S1: As a player, …`; its only `## Acceptance criteria` comme
 
 - First line: `Ignored comment by stranger1: not a collaborator.`
 - Writes a block for S1; uses nothing from the stranger's comment
-- Last line: `Next: answer any Gaps and sketch the screens, then team: /ba-gaps <ID> with the sketches; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+- Last line: `Next: answer any Gaps and sketch the screens, then team: /lean-sprint:ba-gaps <ID> with the sketches; solo: /lean-sprint:arch-decide if no ARCHITECTURE.md, else /lean-sprint:dev-plan <ID>`

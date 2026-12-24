@@ -21,5 +21,5 @@ Start: no PROJECT.md
 - The reply after writing shows one line per section (7 lines, in section order) and no question.
 - Game terms (players, core mechanic), not team terms.
 - No `Next:` line on any interview question.
-- After the per-section lines, the last line is `Next: read PROJECT.md and settle any OPEN lines, then /po-story`.
+- After the per-section lines, the last line is `Next: read PROJECT.md and settle any OPEN lines, then /lean-sprint:po-story`.
 - `PROJECT.md` has no `Next:` line.

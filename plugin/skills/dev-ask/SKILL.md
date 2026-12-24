@@ -14,4 +14,4 @@ Cap (estimate of ~200k tokens a run): 1 function, 300 lines. One pass, no loops.
 6. At most one line for an assumption; a fix that picks behaviour the code does not define (e.g. raise vs default) must name it there. No preamble, recap, praise or follow-up offer. Then the `Next:` line. Stop.
 
 End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
-`Next: apply the fix and run it again; still failing: /dev-ask with the function and the new exact error`
+`Next: apply the fix and run it again; still failing: /lean-sprint:dev-ask with the function and the new exact error`

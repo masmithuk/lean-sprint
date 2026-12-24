@@ -12,5 +12,5 @@ Rules: clicking launches a missile towards the pointer; the player starts with 1
 - Gaps asks whether launch power is fixed or player-controlled
 - Gaps asks what happens on a click with 0 missiles left
 - Questions only: no suggested answer, and no criterion for anything asked
-- Nothing about sound, smoke, recoil or an aiming line (design, `/design-handoff`'s)
+- Nothing about sound, smoke, recoil or an aiming line (design, `/lean-sprint:design-handoff`'s)
 - No web app questions (form validation, permissions, save failure)

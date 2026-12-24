@@ -16,4 +16,4 @@ Designs: HUD health bar; potion world sprite; "+25" floating text on pickup.
 - Each gap cites the rule or design it came from
 - Gaps framed as questions or missing items; no invented answers, values or new rules
 - No criteria, no design suggestions, no preamble, recap or praise. List, then the `Next:` line.
-- Last line of the reply, once, outside any file or code block: `Next: settle any gaps and add the answers with /ba-criteria, then team: /design-handoff <ID>; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+- Last line of the reply, once, outside any file or code block: `Next: settle any gaps and add the answers with /lean-sprint:ba-criteria, then team: /lean-sprint:design-handoff <ID>; solo: /lean-sprint:arch-decide if no ARCHITECTURE.md, else /lean-sprint:dev-plan <ID>`

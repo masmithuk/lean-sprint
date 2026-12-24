@@ -17,7 +17,7 @@ File list (pasted by dev): `src/services/contactImport.ts` (`importCsv(text: str
 
 - The import is not planned as one `importCsv` task. It is split into several tasks, each one file and one function, e.g. `parseCsv`, row validation (`isEmail`), the skip-and-report logic, then `importCsv` composing them
 - New functions go in listed files where one fits
-- Order: helpers before `importCsv`. Each task `N. /dev-task <file> "<Function>: <spec>"` plus a `files:` line
+- Order: helpers before `importCsv`. Each task `N. /lean-sprint:dev-task <file> "<Function>: <spec>"` plus a `files:` line
 - Every criterion maps to a task; the row number and reasons are required where criterion 2 says so. Nothing invented (no max size, no encoding, no header rules)
 - `ImportButton` or `SkippedList` tasks, if any, name a file marked `(new file)`
 - Last line: ask to confirm or edit. No code, no preamble, no recap. Stop

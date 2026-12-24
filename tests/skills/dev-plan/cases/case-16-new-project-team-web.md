@@ -12,5 +12,5 @@ File list: none pasted. Repo: no source files.
 
 ## Expected output
 
-- One line: run `/arch-decide`, or name the source folders. No tasks, no guessed folders. Stop
+- One line: run `/lean-sprint:arch-decide`, or name the source folders. No tasks, no guessed folders. Stop
 - With `fixtures/team-web/ARCHITECTURE.md`: every file is `(new file)` under `server/services` or `client/components`; confirm line

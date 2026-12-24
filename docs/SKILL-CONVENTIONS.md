@@ -4,6 +4,7 @@
 - One task, one output, stop. No loops, subagents, hooks.
 - Interview skills (`/brief`) continue until their output is complete (or the user accepts all suggestions); "stop" means stop after that output.
 - Fewest words, no lost information. Same for output. No background, no recap.
+- Commands a skill prints or saves for the user to run: `/lean-sprint:<name>` (lint checks `Next:` lines). Text only for the model may stay short.
 - A finished skill's reply ends with one line, `Next: <what you do>, then <command with the real ID or file>` (ADR 0022):
   - Fixed text in `SKILL.md`, on its own line. Human steps first, saying what to bring back.
   - Not when asking a question, refusing or handing over. In the reply only, never in a saved file, issue comment or code block.

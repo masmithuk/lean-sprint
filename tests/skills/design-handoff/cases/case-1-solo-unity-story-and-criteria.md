@@ -22,4 +22,4 @@ Criteria:
 - Criteria cited by number; no criterion text, value or outcome restated
 - Text only: no diagrams, ASCII layouts, images or mockups
 - No preamble or recap; questions only in a final `Questions` list, if any, then the `Next:` line
-- Last line of the reply, once, outside any file or code block: `Next: estimate the story (devs, points; solo: optional) and answer any Questions, then team: /handoff shape-dev; solo: /arch-decide if no ARCHITECTURE.md, else /dev-plan <ID>`
+- Last line of the reply, once, outside any file or code block: `Next: estimate the story (devs, points; solo: optional) and answer any Questions, then team: /lean-sprint:handoff shape-dev; solo: /lean-sprint:arch-decide if no ARCHITECTURE.md, else /lean-sprint:dev-plan <ID>`

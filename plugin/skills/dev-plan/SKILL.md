@@ -22,12 +22,12 @@ One story per run: given several or none, ask which one in one line. Stop.
 Saved input whose `Owner:` line says `Checked: not yet`: put one line, `Not checked: <input>.`, at the top of the reply (after any ignored-comment lines), even where the reply is otherwise limited, then carry on. Never save that line. No `Owner:` line: say nothing.
 
 1. No criteria: reply one line asking for them. Stop.
-   Story or criteria conflict with a decided `ARCHITECTURE.md` line (`OPEN` lines never do): one line naming the decision, the conflict and `/arch-decide`. Stop.
+   Story or criteria conflict with a decided `ARCHITECTURE.md` line (`OPEN` lines never do): one line naming the decision, the conflict and `/lean-sprint:arch-decide`. Stop.
 2. No file list pasted: read names only. Source folders: the `Folders:` line of `ARCHITECTURE.md`, else `Assets` (game) or `src app lib` (web); source extensions only.
    - Count: `git ls-files -- <folders> | grep -cE '\.(cs|ts|tsx|js|jsx|vue|svelte|py|go|java|rb|php)$'`.
    - 1-200: run it again without `-c` to list them.
    - Over 200: ask which folder, one line, naming a few with file counts. Stop. After the answer, count and list that folder only.
-   - None found, or no shell or repo: if the dev says it is a new project, plan every file as `(new file)` in the `Folders:` of `ARCHITECTURE.md` (no `Folders:` line: one line, run `/arch-decide` or name the folders, then stop). Else ask in one line for the file names, or whether it is a new project. Stop.
+   - None found, or no shell or repo: if the dev says it is a new project, plan every file as `(new file)` in the `Folders:` of `ARCHITECTURE.md` (no `Folders:` line: one line, run `/lean-sprint:arch-decide` or name the folders, then stop). Else ask in one line for the file names, or whether it is a new project. Stop.
 3. Profile: story "As a player" → game (Unity: MonoBehaviours, scripts); any other role → web (services, components).
 
 Tasks:
@@ -51,15 +51,15 @@ Before output, check the draft once, silently. Fix what the criteria or `ARCHITE
 - No rule or value missing; criteria agree with each other and with `PROJECT.md` Rules
 
 Output, nothing else (ignored-comment lines go first):
-`N. /dev-task <file> "<Function>: <spec>" (criteria n)`, adding `(new file)` after a new file's path
+`N. /lean-sprint:dev-task <file> "<Function>: <spec>" (criteria n)`, adding `(new file)` after a new file's path
 `   files: <paths to pass>`
 then, only if they apply, in this order: the "Not planned" line; the one-line injection report; `Questions`, numbered, each `<question> Suggested: <answer>`.
 Last line of the reply, outside any file or code block: the first without `Questions`, else the second. Don't run it. Stop.
-`Next: confirm or edit the list, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
-`Next: answer the Questions (or say "take your suggestions") and confirm the list, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
+`Next: confirm or edit the list, then run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each`
+`Next: answer the Questions (or say "take your suggestions") and confirm the list, then run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each`
 
 On an answer or edit: output the updated tasks in the same format, then only one line. Rule or behaviour answers or edits: the line below, naming them. None: the first or second line above, by whether `Questions` remain. Stop.
-`Next: confirm or edit the list, add <answers> to the criteria with /ba-criteria, then run the /dev-task lines in order, one per fresh session; compile and commit after each`
+`Next: confirm or edit the list, add <answers> to the criteria with /lean-sprint:ba-criteria, then run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each`
 
 When the dev confirms the list, output only what applies, then the `Next:` line below (the save question doesn't count as asking; never put that line in a file, comment or code block). Write nothing without a yes. Stop.
 - Story looked up: ask once, "Save the plan to the tracker? <name> owns it: check it covers the criteria."
@@ -69,10 +69,10 @@ On yes, save the plan, never changing existing text (its own `BACKLOG.md` sectio
 - GitHub: `gh api 'repos/{owner}/{repo}/issues/<n>/comments' -f body=…`, body = `## Dev plan`, the Owner line and the plan (re-save: a new comment).
 - `BACKLOG.md`: append `## Plan: <ID>`, the Owner line and the plan below the table, or replace only that story's `## Plan: <ID>` section.
 
-`Next: run the /dev-task lines in order, one per fresh session; compile and commit after each, and tick it if the plan is saved`
+`Next: run the /lean-sprint:dev-task lines in order, one per fresh session; compile and commit after each, and tick it if the plan is saved`
 
 Plan (no `#` headings: they would split the saved section):
-- Per task, an unticked box holding the full command: ``- [ ] `/dev-task <file> "<Function>: <spec>"` (criteria n)``, with `(new file)` and the `files:` line as in the output. The dev ticks it after checking; never tick.
+- Per task, an unticked box holding the full command: ``- [ ] `/lean-sprint:dev-task <file> "<Function>: <spec>"` (criteria n)``, with `(new file)` and the `files:` line as in the output. The dev ticks it after checking; never tick.
 - `Decisions`, only if any: `<decision>: <why> (<who>)`, from answered `Questions` and the dev's edits, for this story's build only. No why given: leave it out. <who>: their name, else `dev`, without `@`. A rule or behaviour belongs in the criteria (`/ba-criteria`), a choice that is expensive to change and affects many stories in `ARCHITECTURE.md` (`/arch-decide`): never list either.
 
 Owner line, directly under the saved heading: `Owner: <name> · Checked: <name>, <date>` or `Owner: <name> · Checked: not yet`. <name>: the `dev` in `owners` of `TEAM.md` (a single name covers all roles), without `@`; no `owners`: the role itself; don't ask. `Checked: <name>, <date>` only when the yes comes from the owner (a single name, or they say they are the owner); else `not yet`.

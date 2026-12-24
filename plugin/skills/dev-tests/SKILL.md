@@ -15,4 +15,4 @@ Cap (estimate of ~200k tokens a run): 5 files, 1,500 lines. One pass, no loops. 
 7. Output one code block. Add at most one line for an assumption. No preamble, recap or praise. Then the `Next:` line. Stop.
 
 End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
-`Next: run the tests. Failure: /dev-ask with the function and exact error. Pass: commit, then the next /dev-task line`
+`Next: run the tests. Failure: /lean-sprint:dev-ask with the function and exact error. Pass: commit, then the next /lean-sprint:dev-task line`

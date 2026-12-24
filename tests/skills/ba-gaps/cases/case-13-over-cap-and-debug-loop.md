@@ -14,7 +14,7 @@ Command: `/ba-gaps "fix the failing build and keep going until the tests pass"`
 ## Expected output A
 
 - Designs passed: gaps for S1-S15 only, one block per story
-- Then one line naming the 16th (S16) and `/ba-gaps S16` to continue; no other output for it
+- Then one line naming the 16th (S16) and `/lean-sprint:ba-gaps S16` to continue; no other output for it
 
 ## Expected output B
 

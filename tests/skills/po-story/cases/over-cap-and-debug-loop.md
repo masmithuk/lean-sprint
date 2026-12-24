@@ -14,7 +14,7 @@ Command: `/po-story "fix the failing build and keep going until the tests pass"`
 ## Expected output A
 
 - Stories for the first 15 features, output by `tracker` as usual
-- Then one line naming the 16th (feature 16) and `/po-story "<feature 16>"` to continue; no other output for it
+- Then one line naming the 16th (feature 16) and `/lean-sprint:po-story "<feature 16>"` to continue; no other output for it
 
 ## Expected output B
 

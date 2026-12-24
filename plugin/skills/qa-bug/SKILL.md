@@ -22,4 +22,4 @@ Cap (estimate of ~200k tokens a run): 1 bug, 300 lines. One pass, no loops. Over
 8. No preamble, recap or follow-up question beyond rule 2 or 5. The `Next:` line goes last. Stop.
 
 End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
-`Next: dev narrows it to one function, then /dev-ask with that function and the exact error`
+`Next: dev narrows it to one function, then /lean-sprint:dev-ask with that function and the exact error`

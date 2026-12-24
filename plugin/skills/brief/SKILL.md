@@ -32,4 +32,4 @@ Rules:
 - Stop only when every section is filled or marked OPEN, or the user accepts all suggestions. Then write PROJECT.md and show one line per section, then the `Next:` line. No question after it.
 
 End a finished reply (not asking, refusing or handing over) with this last line, never in a file, comment or code block; don't run it:
-`Next: read PROJECT.md and settle any OPEN lines, then /po-story`
+`Next: read PROJECT.md and settle any OPEN lines, then /lean-sprint:po-story`

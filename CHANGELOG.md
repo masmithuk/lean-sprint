@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Printed and saved commands use the `/lean-sprint:` prefix, so pasting them runs the skill (#93).
 
 ## 0.8.0 (2026-12-24)
 - `/standup`: your yesterday, today, blocked; `team` view and pasteable message; replaces the planned `/pm-status` (#19, ADR 0026).

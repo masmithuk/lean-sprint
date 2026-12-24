@@ -6,6 +6,6 @@ As case 18, with S1 looked up in `BACKLOG.md`. The dev answers the criterion 4 c
 
 ## Expected output
 
-- The answer's reply: `Next:` line names the rule answer for `/ba-criteria`
+- The answer's reply: `Next:` line names the rule answer for `/lean-sprint:ba-criteria`
 - Saved `Decisions`: the pooling choice with why and who
 - The win rule is not under `Decisions`
